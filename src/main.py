@@ -15,6 +15,7 @@ from .images import hydrate_article_images
 from .markets import fetch_markets_data
 from .publish import publish_static_site
 from .renderer import render_newspaper_pdf
+from .snapshots import build_section_snapshots
 from .weather import fetch_weather
 
 logging.basicConfig(
@@ -76,8 +77,21 @@ def main() -> None:
     with_imgs = sum(1 for a in all_candidates if a.image_data_uri)
     logger.info("Embedded %d grayscale e-ink photographs.", with_imgs)
 
+    # 3.5 Build title-only Community Pulse snapshots (Hacker News, Lobste.rs, Gaming Wire)
+    snapshots = build_section_snapshots(config, articles_by_section, runner_ups)
+    if snapshots:
+        logger.info("Built title snapshots for sections: %s", ", ".join(snapshots.keys()))
+
     # 4. Assemble Front Page, Morning Briefing, Section Editions & Back-Page Digest
-    edition = assemble_edition(config, now, weather, articles_by_section, runner_ups, markets=markets)
+    edition = assemble_edition(
+        config,
+        now,
+        weather,
+        articles_by_section,
+        runner_ups,
+        markets=markets,
+        snapshots=snapshots,
+    )
 
     # 5. Render 2-pass PDF with exact Front Page jump numbers + KOReader TOC bookmarks
     page_count = render_newspaper_pdf(

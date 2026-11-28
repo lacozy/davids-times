@@ -123,6 +123,27 @@ class MarketsData:
 
 
 @dataclass
+class SnapshotItem:
+    title: str
+    meta: str = ""
+
+
+@dataclass
+class SnapshotColumn:
+    title: str
+    subtitle: str = ""
+    items: list[SnapshotItem] = field(default_factory=list)
+    start_index: int = 1
+
+
+@dataclass
+class SectionSnapshot:
+    banner_title: str
+    banner_sub: str = ""
+    columns: list[SnapshotColumn] = field(default_factory=list)
+
+
+@dataclass
 class SectionEdition:
     id: str
     title: str
@@ -148,5 +169,6 @@ class NewspaperEdition:
     sections: list[SectionEdition] = field(default_factory=list)
     also_in_news: list[BriefingItem] = field(default_factory=list)
     markets: Optional[MarketsData] = None
+    snapshots: dict[str, SectionSnapshot] = field(default_factory=dict)
     generated_at: str = ""
     total_articles: int = 0

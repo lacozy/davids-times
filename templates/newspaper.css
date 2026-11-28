@@ -775,6 +775,130 @@ html, body {
 }
 
 /* ==========================================================================
+   COMMUNITY PULSE TITLE SNAPSHOTS (Hacker News, Lobste.rs, Gaming Wire)
+   ========================================================================== */
+
+.snapshot-box {
+  border-top: 1.5pt solid #000;
+  border-bottom: 0.9pt solid #000;
+  border-left: 0.45pt solid #333;
+  border-right: 0.45pt solid #333;
+  background: #f8f8f8;
+  padding: 1.7mm 2.1mm;
+  margin-bottom: 3.2mm;
+  break-inside: avoid;
+}
+
+.snapshot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 0.55pt solid #111;
+  padding-bottom: 0.8mm;
+  margin-bottom: 1.4mm;
+}
+
+.snapshot-banner-title {
+  font-family: 'Libre Franklin', Arial, sans-serif;
+  font-size: 6.2pt;
+  font-weight: 800;
+  letter-spacing: 0.8pt;
+  text-transform: uppercase;
+  color: #000;
+}
+
+.snapshot-banner-sub {
+  font-family: 'Newsreader', Georgia, serif;
+  font-style: italic;
+  font-size: 5.8pt;
+  color: #333;
+}
+
+.snapshot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3mm;
+}
+
+.snapshot-grid.single-col {
+  grid-template-columns: 1fr;
+}
+
+.snapshot-col {
+  min-width: 0;
+}
+
+.snapshot-col + .snapshot-col {
+  border-left: 0.45pt solid #999;
+  padding-left: 2.6mm;
+}
+
+.snapshot-col-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  border-bottom: 0.4pt solid #666;
+  padding-bottom: 0.5mm;
+  margin-bottom: 1mm;
+}
+
+.snapshot-col-title {
+  font-family: 'Libre Franklin', Arial, sans-serif;
+  font-size: 5.7pt;
+  font-weight: 800;
+  letter-spacing: 0.6pt;
+  text-transform: uppercase;
+  color: #000;
+}
+
+.snapshot-col-sub {
+  font-family: 'Libre Franklin', Arial, sans-serif;
+  font-size: 4.9pt;
+  color: #444;
+  text-transform: uppercase;
+}
+
+.snapshot-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.snapshot-item {
+  padding: 0.8mm 0;
+  border-bottom: 0.3pt solid #d0d0d0;
+}
+
+.snapshot-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.snapshot-item-title {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 7pt;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #000;
+}
+
+.snapshot-num {
+  font-family: 'Libre Franklin', Arial, sans-serif;
+  font-size: 5.6pt;
+  font-weight: 800;
+  color: #333;
+  margin-right: 0.8mm;
+}
+
+.snapshot-item-meta {
+  font-family: 'Libre Franklin', Arial, sans-serif;
+  font-size: 5pt;
+  color: #444;
+  margin-top: 0.25mm;
+  letter-spacing: 0.15pt;
+}
+
+/* ==========================================================================
    BACK PAGE: ALSO IN THE NEWS & COLOPHON
    ========================================================================== */
 

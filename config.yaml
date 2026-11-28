@@ -36,6 +36,12 @@ markets:
   earnings_count: 7              # Top 7 largest-cap upcoming earnings
   earnings_lookahead_days: 6
 
+snapshots:
+  enabled: true
+  hn_count: 6                    # Top 6 Hacker News front-page titles
+  lobsters_count: 6              # Top 6 Lobste.rs hottest thread titles
+  gaming_wire_count: 10          # Top 10 diverse gaming headlines / Reddit buzz titles
+
 # Front-page benchmark feeds used purely to detect cross-outlet breaking news consensus.
 # If CNN/BBC/NPR AND The New York Times front page are leading with the same story, it rockets to Page 1!
 consensus_feeds:
@@ -184,15 +190,6 @@ sections:
         type: "rss"
         url: "https://www.gematsu.com/feed"
         weight: 1.05
-      # Optional: Reddit r/Games & r/gaming RSS (skipped gracefully if Reddit rate-limits unauthenticated requests)
-      - name: "r/Games"
-        type: "reddit_rss"
-        url: "https://www.reddit.com/r/Games/top.rss?t=day"
-        weight: 1.20
-      - name: "r/gaming"
-        type: "reddit_rss"
-        url: "https://www.reddit.com/r/gaming/top.rss?t=day"
-        weight: 1.15
 
   - id: "movies"
     title: "Movies"
@@ -242,24 +239,30 @@ sections:
 
   - id: "software_cs"
     title: "Software & CS"
-    subtitle: "Engineering & Computing Culture"
+    subtitle: "Engineering, Security & Tech"
     max_articles: 4
     max_per_source: 2
     feeds:
-      - name: "Hacker News"
-        type: "hn_top"           # Live Hacker News front page (official API, zero auth)
-        weight: 1.35
+      # Real reported tech/software journalism (Hacker News & Lobste.rs titles appear in the Developer Pulse box above!)
       - name: "Ars Technica"
         type: "rss"
         url: "https://feeds.arstechnica.com/arstechnica/technology-lab"
-        weight: 1.25
-      - name: "Lobste.rs"
-        type: "rss"
-        url: "https://lobste.rs/rss"
-        weight: 1.25
+        weight: 1.35
       - name: "The Register"
         type: "rss"
         url: "https://www.theregister.com/software/headlines.atom"
+        weight: 1.25
+      - name: "TechCrunch"
+        type: "rss"
+        url: "https://techcrunch.com/feed/"
+        weight: 1.20
+      - name: "The New Stack"
+        type: "rss"
+        url: "https://thenewstack.io/feed/"
+        weight: 1.20
+      - name: "IEEE Spectrum"
+        type: "rss"
+        url: "https://spectrum.ieee.org/feeds/feed.rss"
         weight: 1.15
 
   - id: "markets"

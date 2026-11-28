@@ -683,7 +683,7 @@ def fetch_all_sections(
             if len(picked_for_sec) < target_fetch and source_counts.get(cand.source, 0) < max_per_source + 1:
                 picked_for_sec.append(cand)
                 source_counts[cand.source] = source_counts.get(cand.source, 0) + 1
-            elif sec_runner_count < 6:
+            elif sec_runner_count < 14:
                 runner_up_candidates.append(cand)
                 sec_runner_count += 1
 

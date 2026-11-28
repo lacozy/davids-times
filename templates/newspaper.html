@@ -285,6 +285,41 @@
     </div>
     {% endif %}
 
+    <!-- Title-Only Community Pulse Snapshot (Hacker News, Lobste.rs, Gaming Wire) -->
+    {% if sec.id in edition.snapshots %}
+    {% set snap = edition.snapshots[sec.id] %}
+    <div class="snapshot-box">
+      <div class="snapshot-header">
+        <span class="snapshot-banner-title">{{ snap.banner_title }}</span>
+        {% if snap.banner_sub %}
+          <span class="snapshot-banner-sub">{{ snap.banner_sub }}</span>
+        {% endif %}
+      </div>
+      <div class="snapshot-grid {% if snap.columns | length == 1 %}single-col{% endif %}">
+        {% for col in snap.columns %}
+        <div class="snapshot-col">
+          <div class="snapshot-col-head">
+            <span class="snapshot-col-title">{{ col.title }}</span>
+            {% if col.subtitle %}
+              <span class="snapshot-col-sub">{{ col.subtitle }}</span>
+            {% endif %}
+          </div>
+          <ol class="snapshot-list">
+            {% for it in col.items %}
+            <li class="snapshot-item">
+              <div class="snapshot-item-title"><span class="snapshot-num">{{ col.start_index + loop.index0 }}.</span>{{ it.title }}</div>
+              {% if it.meta %}
+                <div class="snapshot-item-meta">{{ it.meta }}</div>
+              {% endif %}
+            </li>
+            {% endfor %}
+          </ol>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+
     {% for art in sec.articles %}
       {% if not loop.first %}
         <div class="article-divider">❖</div>

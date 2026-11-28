@@ -5,7 +5,7 @@ from datetime import datetime
 from typing import Any, Optional
 
 from .fetcher import FeedCandidate
-from .models import Article, BriefingItem, MarketsData, NewspaperEdition, SectionEdition, WeatherData
+from .models import Article, BriefingItem, MarketsData, NewspaperEdition, SectionEdition, SectionSnapshot, WeatherData
 
 # Avoid splitting on common newspaper abbreviations like U.S., S.F., Mr., Dr., St.
 SENTENCE_SPLIT = re.compile(r"(?<!\bU\.S)(?<!\bU\.K)(?<!\bS\.F)(?<!\bMr)(?<!\bMs)(?<!\bDr)(?<!\bSt)(?<!\bJr)(?<!\bSr)(?<!\bGov)(?<!\bSen)(?<!\bRep)(?<=[.!?])\s+")
@@ -102,6 +102,7 @@ def assemble_edition(
     articles_by_section: dict[str, list[Article]],
     runner_ups: list[FeedCandidate],
     markets: Optional[MarketsData] = None,
+    snapshots: Optional[dict[str, SectionSnapshot]] = None,
 ) -> NewspaperEdition:
     """Assemble the Front Page, Morning Briefing, Section Editions, and Back-Page Digest."""
     paper_cfg = config["paper"]
@@ -261,6 +262,7 @@ def assemble_edition(
         sections=sections,
         also_in_news=also_in_news,
         markets=markets,
+        snapshots=snapshots or {},
         generated_at=now.strftime("%I:%M %p %Z").lstrip("0"),
         total_articles=total_articles,
     )
