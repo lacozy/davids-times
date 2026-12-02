@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "items": [
     {
       "date": "2026-11-26",
@@ -900,6 +900,156 @@
       "section": "markets",
       "url": "cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
       "title": "China restricts exports of humanoid robots \u2014 and underlying tech"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cm1dvznyq7eko",
+      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/01/san-francisco-moves-forward-with-250-homes-for-middle-class-residents-in-potrero-hill",
+      "title": "San Francisco Moves Forward With 250 Homes for Middle-Class Residents in Potrero Hill"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "top_news",
+      "url": "npr.org/nx-s1-6037796",
+      "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapon bans"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cmedqgwegjzqo",
+      "title": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/02/us/former-nfl-star-warren-sapp-arrested-hnk",
+      "title": "Former NFL star Warren Sapp arrested, accused of shoving officer after making records request"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/01/this-is-our-show-lawyers-allege-police-misconduct-in-stud-alley-arrests",
+      "title": "\u2018This Is Our Show\u2019: Lawyers Allege Police Misconduct in Stud Alley Arrests"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "san_francisco",
+      "url": "sfstandard.com/2026/12/01/spin-ends-san-francisco-scooter-operations-plans-exit-california",
+      "title": "Spin ends San Francisco scooter operations, plans to exit California"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/anduril-california-peter-thiel-surveillance-defense-ai-tax-break",
+      "title": "California set to give military and surveillance firm Anduril a $50 million tax break"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/arkane-arent-out-of-the-woods-yet-and-ubisoft-seemingly-wont-be-the-buyer-but-a-report-suggests-xbox-are-closing-in-on-a-new-deal-for-the-dishonred-studio",
+      "title": "Arkane aren't out of the woods yet, and Ubisoft seemingly won't be the buyer, but a report suggests Xbox are closing in on a new deal for the Dishonored studio"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "gaming",
+      "url": "kotaku.com/the-deal-to-save-arkane-and-blade-keeps-sounding-more-complicated-and-uncertain-2001002135",
+      "title": "The Deal To Save Arkane And Blade Keeps Sounding More Complicated And Uncertain"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/lufia-i-ii-the-sinistrals-saga-is-a-package-of-one-ok-seeming-and-one-ahead-of-its-time-sounding-classic-snes-rpgs-thats-coming-out-next-april",
+      "title": "Lufia I & II The Sinistrals Saga is a package of one ok-seeming and one ahead-of-its-time-sounding classic SNES RPGs that's coming out next April"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "gaming",
+      "url": "ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
+      "title": "Every BioShock Game Is Coming to Xbox Game Pass This Month"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "movies",
+      "url": "variety.com/2026/film/news/shah-rukh-khan-king-overseas-advance-bookings-1236962949",
+      "title": "Shah Rukh Khan\u2019s \u2018King\u2019 Opens Overseas Advance Bookings Ahead of Dec. 24 Release (EXCLUSIVE)"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "movies",
+      "url": "deadline.com/2026/12/berlin-film-festival-ai-themed-thriller-zoma-leonie-benesch-1237237196",
+      "title": "Berlinale: AI-Themed Courtroom Thriller \u2018Zoma\u2019 Starring Leonie Benesch Set To Open Festival"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "movies",
+      "url": "hollywoodreporter.com/movies/movie-news/guardian-global-release-date-for-idf-expose-naza-1236767320",
+      "title": "The Guardian Sets Global Release Date for \u2018NAZA\u2019"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/gong-li-tv-drama-debut-youku-mother-son-series-1236963000",
+      "title": "Gong Li to Make Television Drama Debut, Lead and Executive Produce Youku Series"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "television",
+      "url": "deadline.com/2026/12/south-park-back-hbo-max-paramount-specials-lawsuit-dropped-1237237962",
+      "title": "\u2018South Park\u2019 Returns To HBO Max, Joined By Disputed Paramount+ Specials As Lawsuit Is Dropped"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "television",
+      "url": "hollywoodreporter.com/tv/tv-news/anthony-chen-series-fish-head-curry-vivian-wu-wu-kang-ren-1236765451",
+      "title": "Singaporean Filmmaker Anthony Chen Unveils First TV Series \u2018Fish Head Curry,\u2019 Starring Vivian Wu and Wu Kang-ren"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "software_cs",
+      "url": "thenewstack.io/spacex-cursor-grok-build",
+      "title": "SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear."
+    },
+    {
+      "date": "2026-12-02",
+      "section": "software_cs",
+      "url": "thenewstack.io/aws-ergo-model",
+      "title": "AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "software_cs",
+      "url": "arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means."
+    },
+    {
+      "date": "2026-12-02",
+      "section": "software_cs",
+      "url": "spectrum.ieee.org/glenn-zorpette-retires",
+      "title": "Glenn Zorpette: The Editor Who Went to See for Himself"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/c9j3k88vmek7o",
+      "title": "Open second bank account in case of cyber shutdown, Britons told"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/01/regeneron-stock-outlook.html",
+      "title": "Regeneron has three growth engines, a $17 billion war chest and a pipeline full of promise"
+    },
+    {
+      "date": "2026-12-02",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+      "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds"
     }
   ]
 }
