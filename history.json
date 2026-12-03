@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "items": [
     {
       "date": "2026-11-26",
@@ -1050,6 +1050,156 @@
       "section": "markets",
       "url": "cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
       "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/03/europe/russia-kyiv-opera-center-nato-intl-hnk",
+      "title": "Opera house and shopping mall hit in days of relentless Russian attacks on Kyiv"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/vince-biagtan-youth-commissioner",
+      "title": "People We Meet: Vince Biagtan, a private school youth commissioner from the Tenderloin"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cw1l0r63np6qo",
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cm9w9xrkqk5no",
+      "title": "Tech companies issue urgent call for advanced security over AI threat"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/01/us/john-waynes-airport-name",
+      "title": "Trump rejects decision to rename California\u2019s John Wayne Airport amid controversy over late actor\u2019s comments"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/03/federal-prosecutors-want-to-revoke-release-of-alleged-openai-spy",
+      "title": "Federal Prosecutors Want to Revoke Release of Alleged OpenAI Spy"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/03/the-east-oakland-buddha-shrine-that-inspired-neighborhood-change",
+      "title": "The East Oakland Buddha Shrine That Inspired Neighborhood Change"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/san-francisco-housing-transfer-tax-development-fees",
+      "title": "Attempts to pare back S.F. real-estate tax cut rejected"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/concern-over-gta-6-bonuses-reportedly-factored-into-rockstar-staff-voting-against-union-recognition-as-did-scepticism-over-the-iwgbs-abilities-and-messaging",
+      "title": "Concern over GTA 6 bonuses reportedly factored into Rockstar staff voting against union recognition, as did scepticism over the IWGB's abilities and messaging"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "gaming",
+      "url": "videogameschronicle.com/news/sony-updates-ps5-firmware-for-the-fourth-time-in-six-weeks-as-it-continues-to-fight-jailbreaks",
+      "title": "Sony updates PS5 firmware for the fourth time in six weeks as it continues to fight jailbreaks"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "gaming",
+      "url": "ign.com/articles/new-call-of-duty-map-is-single-hallway",
+      "title": "New Call of Duty: Modern Warfare 4 Map is Just a Single Hallway of Quick-Scope Death"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "gaming",
+      "url": "videogameschronicle.com/news/gamestop-is-selling-game-informers-entire-vault-of-nearly-15000-items-and-its-former-editor-is-angry",
+      "title": "GameStop is selling Game Informer\u2019s entire vault of nearly 15,000 items and its former editor is angry"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "movies",
+      "url": "hollywoodreporter.com/lists/zendaya-best-press-tour-looks",
+      "title": "Zendaya\u2019s Best Press Tour Looks, From \u2018Dune\u2019 to \u2018Challengers\u2019 to \u2018The Odyssey\u2019"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "movies",
+      "url": "hollywoodreporter.com/movies/movie-news/dune-3-first-reactions-1236768321",
+      "title": "\u2018Dune: Part Three\u2019: First Reactions From the Premiere"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "movies",
+      "url": "variety.com/2026/film/reviews/november-1963-review-john-travolta-1236963268",
+      "title": "\u2018November 1963\u2019 Review: John Travolta Is the Second Gunman in a JFK Conspiracy Thriller That Says \u2014 Unconvincingly \u2014 That the Mob Did It"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "television",
+      "url": "variety.com/2026/tv/reviews/pride-and-prejudice-review-netflix-jane-austen-1236963500",
+      "title": "\u2018Pride and Prejudice\u2019 Review: Netflix\u2019s Jane Austen Adaptation Is a Delectable Holiday Treat"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "television",
+      "url": "deadline.com/2026/12/scrubs-zach-braff-aseem-batra-sam-lloyd-tribute-interview-1237238115",
+      "title": "\u2018Scrubs\u2019: Zach Braff & Showrunner Aseem Batra On The Moving Sam Lloyd Tribute That Brought Back So Many Favorites & Who May Do Encore"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "television",
+      "url": "deadline.com/2026/12/bbc-microdrama-eastenders-silent-witness-storylines-1237239397",
+      "title": "BBC Studios Turning \u201cSeminal\u201d \u2018EastEnders\u2019 & \u2018Silent Witness\u2019 Storylines Into Microdramas"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "software_cs",
+      "url": "theregister.com/os-platforms/2026/12/03/tiny-hat-puts-old-pcs-back-in-the-game/5313940",
+      "title": "Tiny Hat puts old PCs back in the game"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "software_cs",
+      "url": "theregister.com/software/2026/12/03/zoho-stops-training-developers-because-it-doesnt-think-theyll-get-jobs/5314169",
+      "title": "Zoho stops training developers because it doesn\u2019t think they\u2019ll get jobs"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/03/inertia-enterprises-needs-100m-laser-diodes-for-a-single-fusion-power-plant-heres-how-it-will-build-one",
+      "title": "Inertia Enterprises needs 100M laser diodes for a single fusion power plant. Here\u2019s how it will build one."
+    },
+    {
+      "date": "2026-12-03",
+      "section": "software_cs",
+      "url": "thenewstack.io/subquadratic-savant-context-window",
+      "title": "4 million tokens for 40 cents \u2014 the economics of RAG just changed"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/03/citigroup-baird-outperform-price-target.html",
+      "title": "Citigroup has tumbled over the past three months. Baird says it's time to buy"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+      "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital"
+    },
+    {
+      "date": "2026-12-03",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/cr20vzlgq2z5o",
+      "title": "Electricity grid operator boss resigns as government backs fresh leadership"
     }
   ]
 }
