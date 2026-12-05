@@ -3,22 +3,30 @@
   <id>urn:davids-times:catalog</id>
   <title>The David Times</title>
   <subtitle>All David’s News That’s Fit to Read</subtitle>
-  <updated>2026-12-04T13:31:15Z</updated>
+  <updated>2026-12-05T13:31:13Z</updated>
   <author><name>The David Times</name></author>
   <link rel="self" href="https://lacozy.github.io/davids-times/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://lacozy.github.io/davids-times/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <entry>
-    <title>The David Times - 12/04/2026 (Latest)</title>
-    <id>urn:davids-times:issue:2026-12-04</id>
-    <updated>2026-12-04T13:31:15Z</updated>
+    <title>The David Times - 12/05/2026 (Latest)</title>
+    <id>urn:davids-times:issue:2026-12-05</id>
+    <updated>2026-12-05T13:31:13Z</updated>
     <author><name>The David Times</name></author>
-    <summary>Friday, December 4, 2026 · 62 pages · 25 articles</summary>
+    <summary>Saturday, December 5, 2026 · 63 pages · 25 articles</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://lacozy.github.io/davids-times/issues/2026-12-05-The-David-Times.pdf" type="application/pdf" length="4070172"/>
+  </entry>
+  <entry>
+    <title>The David Times - 12/04/2026</title>
+    <id>urn:davids-times:issue:2026-12-04</id>
+    <updated>2026-12-05T13:31:13Z</updated>
+    <author><name>The David Times</name></author>
+    <summary>Archived Kindle edition from 12/04/2026</summary>
     <link rel="http://opds-spec.org/acquisition" href="https://lacozy.github.io/davids-times/issues/2026-12-04-The-David-Times.pdf" type="application/pdf" length="4270916"/>
   </entry>
   <entry>
     <title>The David Times - 12/03/2026</title>
     <id>urn:davids-times:issue:2026-12-03</id>
-    <updated>2026-12-04T13:31:15Z</updated>
+    <updated>2026-12-05T13:31:13Z</updated>
     <author><name>The David Times</name></author>
     <summary>Archived Kindle edition from 12/03/2026</summary>
     <link rel="http://opds-spec.org/acquisition" href="https://lacozy.github.io/davids-times/issues/2026-12-03-The-David-Times.pdf" type="application/pdf" length="4088461"/>
@@ -26,7 +34,7 @@
   <entry>
     <title>The David Times - 12/02/2026</title>
     <id>urn:davids-times:issue:2026-12-02</id>
-    <updated>2026-12-04T13:31:15Z</updated>
+    <updated>2026-12-05T13:31:13Z</updated>
     <author><name>The David Times</name></author>
     <summary>Archived Kindle edition from 12/02/2026</summary>
     <link rel="http://opds-spec.org/acquisition" href="https://lacozy.github.io/davids-times/issues/2026-12-02-The-David-Times.pdf" type="application/pdf" length="4102730"/>
@@ -34,7 +42,7 @@
   <entry>
     <title>The David Times - 12/01/2026</title>
     <id>urn:davids-times:issue:2026-12-01</id>
-    <updated>2026-12-04T13:31:15Z</updated>
+    <updated>2026-12-05T13:31:13Z</updated>
     <author><name>The David Times</name></author>
     <summary>Archived Kindle edition from 12/01/2026</summary>
     <link rel="http://opds-spec.org/acquisition" href="https://lacozy.github.io/davids-times/issues/2026-12-01-The-David-Times.pdf" type="application/pdf" length="4054137"/>
@@ -42,7 +50,7 @@
   <entry>
     <title>The David Times - 11/30/2026</title>
     <id>urn:davids-times:issue:2026-11-30</id>
-    <updated>2026-12-04T13:31:15Z</updated>
+    <updated>2026-12-05T13:31:13Z</updated>
     <author><name>The David Times</name></author>
     <summary>Archived Kindle edition from 11/30/2026</summary>
     <link rel="http://opds-spec.org/acquisition" href="https://lacozy.github.io/davids-times/issues/2026-11-30-The-David-Times.pdf" type="application/pdf" length="4210602"/>
@@ -50,7 +58,7 @@
   <entry>
     <title>The David Times - 11/29/2026</title>
     <id>urn:davids-times:issue:2026-11-29</id>
-    <updated>2026-12-04T13:31:15Z</updated>
+    <updated>2026-12-05T13:31:13Z</updated>
     <author><name>The David Times</name></author>
     <summary>Archived Kindle edition from 11/29/2026</summary>
     <link rel="http://opds-spec.org/acquisition" href="https://lacozy.github.io/davids-times/issues/2026-11-29-The-David-Times.pdf" type="application/pdf" length="4014749"/>
@@ -58,7 +66,7 @@
   <entry>
     <title>The David Times - 11/28/2026</title>
     <id>urn:davids-times:issue:2026-11-28</id>
-    <updated>2026-12-04T13:31:15Z</updated>
+    <updated>2026-12-05T13:31:13Z</updated>
     <author><name>The David Times</name></author>
     <summary>Archived Kindle edition from 11/28/2026</summary>
     <link rel="http://opds-spec.org/acquisition" href="https://lacozy.github.io/davids-times/issues/2026-11-28-The-David-Times.pdf" type="application/pdf" length="4026437"/>
@@ -66,7 +74,7 @@
   <entry>
     <title>The David Times - 11/27/2026</title>
     <id>urn:davids-times:issue:2026-11-27</id>
-    <updated>2026-12-04T13:31:15Z</updated>
+    <updated>2026-12-05T13:31:13Z</updated>
     <author><name>The David Times</name></author>
     <summary>Archived Kindle edition from 11/27/2026</summary>
     <link rel="http://opds-spec.org/acquisition" href="https://lacozy.github.io/davids-times/issues/2026-11-27-The-David-Times.pdf" type="application/pdf" length="3747301"/>
@@ -74,7 +82,7 @@
   <entry>
     <title>The David Times - 11/26/2026</title>
     <id>urn:davids-times:issue:2026-11-26</id>
-    <updated>2026-12-04T13:31:15Z</updated>
+    <updated>2026-12-05T13:31:13Z</updated>
     <author><name>The David Times</name></author>
     <summary>Archived Kindle edition from 11/26/2026</summary>
     <link rel="http://opds-spec.org/acquisition" href="https://lacozy.github.io/davids-times/issues/2026-11-26-The-David-Times.pdf" type="application/pdf" length="3823131"/>
@@ -82,7 +90,7 @@
   <entry>
     <title>The David Times - 11/25/2026</title>
     <id>urn:davids-times:issue:2026-11-25</id>
-    <updated>2026-12-04T13:31:15Z</updated>
+    <updated>2026-12-05T13:31:13Z</updated>
     <author><name>The David Times</name></author>
     <summary>Archived Kindle edition from 11/25/2026</summary>
     <link rel="http://opds-spec.org/acquisition" href="https://lacozy.github.io/davids-times/issues/2026-11-25-The-David-Times.pdf" type="application/pdf" length="3725395"/>
@@ -90,7 +98,7 @@
   <entry>
     <title>The David Times - 11/24/2026</title>
     <id>urn:davids-times:issue:2026-11-24</id>
-    <updated>2026-12-04T13:31:15Z</updated>
+    <updated>2026-12-05T13:31:13Z</updated>
     <author><name>The David Times</name></author>
     <summary>Archived Kindle edition from 11/24/2026</summary>
     <link rel="http://opds-spec.org/acquisition" href="https://lacozy.github.io/davids-times/issues/2026-11-24-The-David-Times.pdf" type="application/pdf" length="4259112"/>
