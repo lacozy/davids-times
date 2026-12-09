@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "items": [
-    {
-      "date": "2026-11-28",
-      "section": "top_news",
-      "url": "cnn.com/2026/11/28/asia/afghan-school-explosion-intl",
-      "title": "Afghanistan school blast kills 10 students, injures more than 110"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/11/people-we-meet-berna-medrano-the-woman-behind-somas-late-night-slices",
-      "title": "People We Meet: Berna Medrano, the woman behind SoMa\u2019s late-night slices"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "top_news",
-      "url": "cnn.com/2026/11/28/middleeast/msf-gaza-israel-deaths-intl",
-      "title": "MSF \u2018outraged\u2019 as two workers killed in Israeli strike on Gaza"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/c84gnq3qq9rno",
-      "title": "Argentina fails to stop Falkland Islands oil drilling project"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cm15ekqvlezeo",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/11/27/in-a-time-of-rising-costs-one-thanksgiving-commodity-is-cheaper-cannabis",
-      "title": "In a Time of Rising Costs, One Thanksgiving Commodity is Cheaper: Cannabis"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/11/27/holiday-light-displays-near-me-christmas-hanukkah-filoli-lets-glow-glowfari",
-      "title": "Where to Find the Bay\u2019s Most Festive Light Displays (Including These Free Events)"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "san_francisco",
-      "url": "sfist.com/2026/11/27/famed-tom-jerry-christmas-house-demolished-to-make-way-for-two-unit-building",
-      "title": "Famed Tom & Jerry Christmas House Demolished to Make Way For Two-Unit Building"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/the-pc-specs-for-mass-effect-like-rpg-exodus-are-basically-bearable-for-a-blockbuster-space-opera-in-2026",
-      "title": "The PC specs for Mass Effect-like RPG Exodus are basically bearable for a blockbuster space opera in 2026"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/the-witcher-3-remastereds-latest-patch-takes-aim-at-mods-nicking-all-of-geralts-possessions-disappearing-buildings-and-an-outbreak-of-overly-bright-red-npc-leg-areas",
-      "title": "The Witcher 3 Remastered's latest patch takes aim at mods nicking all of Geralt's possessions, disappearing buildings and an outbreak of \"overly bright red\" NPC leg areas"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "gaming",
-      "url": "eurogamer.net/yooka-laylee-skipping-xbox-costs",
-      "title": "Yooka-Laylee studio explains upcoming Definitive Edition's absence on Xbox to 'frustrated' fans"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "gaming",
-      "url": "ign.com/articles/best-tech-gifts-2026",
-      "title": "The 14 Best Tech Gifts We Recommend for 2026 and Beyond"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "movies",
-      "url": "deadline.com/2026/11/denis-villeneuve-disappointed-avengers-dune-release-date-1237234307",
-      "title": "Denis Villeneuve \u201cDeeply Disappointed\u201d That \u2018Avengers: Doomsday\u2019 Will Launch On Same Weekend As \u2018Dune: Part Three\u2019"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "movies",
-      "url": "variety.com/2026/film/markets-festivals/demon-baby-contract-killers-indonesian-dark-comedy-gokill-1236959976",
-      "title": "A Demon Baby and a Contract-Killing Company Anchor Indonesian Dark Comedy \u2018Gokill\u2019 at JAFF Market"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "movies",
-      "url": "variety.com/2026/film/global/furies-rami-kodeih-nora-mariana-lebanon-doha-1236959954",
-      "title": "Filmmakers Behind Lebanon\u2019s Oscar Contender \u2018Furies\u2019 on Cinema as \u2018an Act of Resilience and Catharsis\u2019"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/nbc-israel-military-aid-spot-middle-east-girl-1236959795",
-      "title": "NBC Pulls Spot Advocating for End of U.S. Military Aid to Israel, Will Review Approval Procedures After Outcry"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "television",
-      "url": "hollywoodreporter.com/tv/tv-news/gayle-king-miss-cbs-mornings-death-son-in-law-virgil-miller-1236764264",
-      "title": "Gayle King to Miss Week of \u2018CBS Mornings\u2019 Shows Amid Death of Her Son-in-Law Virgil Miller"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "television",
-      "url": "deadline.com/2026/11/channel-4-responds-huw-edwards-doc-government-criticism-1237234520",
-      "title": "Channel 4 Defends Huw Edwards Doc After Government Criticism: \u201cThere Is Clear Public Interest In Confronting Him With Questions\u201d"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "software_cs",
-      "url": "github.com/p-e-w/heretic/issues/601",
-      "title": "Farewell"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "software_cs",
-      "url": "news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-      "title": "Loom seamlessly combines weaving, knitting and braiding"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "software_cs",
-      "url": "theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200",
-      "title": "Unkernel and Trynix just transported computing to 2035"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "software_cs",
-      "url": "madrigalgames.com/blog/so-i-rewrote-my-game-in-c3",
-      "title": "So, I rewrote my game in C3"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "markets",
-      "url": "cnbc.com/2026/11/27/walmart-costco-valuations-ai-stocks.html",
-      "title": "Walmart is crushing SpaceX. Only one is a bargain"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "markets",
-      "url": "cnbc.com/2026/11/27/josh-brown-lost-a-bet-on-disney-it-is-now-on-his-best-stocks-in-the-market-list.html",
-      "title": "Josh Brown lost a bet on Disney. It is now on his Best Stocks in the Market list"
-    },
-    {
-      "date": "2026-11-28",
-      "section": "markets",
-      "url": "cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow"
-    },
     {
       "date": "2026-11-29",
       "section": "top_news",
@@ -1650,6 +1500,156 @@
       "section": "markets",
       "url": "bbc.co.uk/news/articles/cwrkgp42n6rpo",
       "title": "'Knock louder!' - Parcel delivery firms may face stricter rules"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cr782q4gv2glo",
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/nancy-pelosi-farewell-speech-san-francisco",
+      "title": "Nancy Pelosi talks children, America\u2019s future and threat of AI in farewell speech"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/08/economy/trump-email-fed-board-rate-cut",
+      "title": "Trump aide emailed Fed\u2019s board urging lower rates"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/c6jd7pxmzzxno",
+      "title": "AOC puts White House ambitions on hold with safer bet on Senate run"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/08/politics/ocasio-cortez-senate-run-2028-presidential",
+      "title": "Why AOC chose the Senate instead of a 2028 presidential campaign"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/08/california-health-officials-report-88-flu-related-deaths-early-illness-surge-in-bay-area",
+      "title": "California Health Officials Report 88 Flu-Related Deaths, Early Illness Surge in Bay Area"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/san-francisco-millionaires-luxury-anthropic-ipo",
+      "title": "Chefs and clubs and homes, oh my! San Francisco\u2019s new AI rich go shopping."
+    },
+    {
+      "date": "2026-12-09",
+      "section": "san_francisco",
+      "url": "sfstandard.com/2026/12/08/sf-proposes-permanent-castro-home-lgbtq-history-museum",
+      "title": "SF proposes permanent Castro home for LGBTQ+ history museum"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "gaming",
+      "url": "videogameschronicle.com/news/injustice-3-art-and-screenshots-appear-to-have-leaked-before-a-potential-reveal-at-the-game-awards",
+      "title": "Injustice 3 art and screenshots appear to have leaked before a potential reveal at The Game Awards"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "gaming",
+      "url": "videogameschronicle.com/news/south-of-midnight-is-being-adapted-into-a-tv-show-by-barack-and-michelle-obamas-production-company",
+      "title": "South of Midnight is being adapted into a TV show by Barack and Michelle Obama\u2019s production company"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
+      "title": "Star Wars Galactic Racer's first major update, Speed Legends, adds two new podracers Sebulba merked in episode one and private multiplayer lobbies"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "gaming",
+      "url": "eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
+      "title": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "movies",
+      "url": "hollywoodreporter.com/movies/movie-news/national-film-registry-avengers-blair-witch-project-batman-1236769625",
+      "title": "\u2018There Will Be Blood,\u2019 \u2018Stand by Me,\u2019 \u2018Rain Man,\u2019 \u2018The Blair Witch Project,\u2019 \u2018The Avengers\u2019 Enter National Film Registry"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "movies",
+      "url": "variety.com/2026/film/columns/taylor-swift-surprise-appearance-academy-chanel-womens-luncheon-1236969465",
+      "title": "Taylor Swift Makes Surprise Appearance at Academy and Chanel Women\u2019s Luncheon in Los Angeles"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "movies",
+      "url": "variety.com/2026/film/global/dubai-film-tv-rebate-1236969823",
+      "title": "Dubai Launches 40% Film and TV Rebate Amid Push to Boost Role as an Entertainment Industry Hub"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/cnbc-alpha-launch-subscription-service-streaming-investors-1236969837",
+      "title": "CNBC Readies Launch of \u2018Alpha\u2019 Subscription Service for Everyday Investors"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/ncis-origins-season-3-cote-de-pablos-return-ziva-1236969730",
+      "title": "\u2018NCIS: Origins\u2019 Season 3 to Conclude With Cote De Pablo\u2019s Return as Ziva David"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "television",
+      "url": "hollywoodreporter.com/tv/tv-news/rockford-files-trailer-david-boreanaz-nbc-1236772101",
+      "title": "\u2018Rockford Files\u2019 Trailer Gets Jim Rockford Out of Prison and Into Trouble"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "software_cs",
+      "url": "arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
+      "title": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "software_cs",
+      "url": "thenewstack.io/anthropic-agent-identity-wag",
+      "title": "Anthropic wants to kill shared API keys \u2014 and give AI agents their own identities"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise",
+      "title": "Spotify lays off 400 people as part of broad restructuring exercise"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
+      "title": "Robinhood has plunged 40% in three months. Why Piper Sandler thinks the sell-off is overdone"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/cq1j62w4drdgo",
+      "title": "JCB boss called before MPs over claims its diggers are being sold to Russia"
+    },
+    {
+      "date": "2026-12-09",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html",
+      "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock"
     }
   ]
 }
