@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "items": [
-    {
-      "date": "2026-11-30",
-      "section": "top_news",
-      "url": "cnn.com/2026/11/29/europe/spain-election-results-sanchez-intl",
-      "title": "S\u00e1nchez steps down as Socialist Party leader as Spain\u2019s far right set to play kingmaker to conservatives"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "san_francisco",
-      "url": "sfstandard.com/2026/11/29/golden-gate-park-bison-bambi-death-necropsy",
-      "title": "What killed Bambi? Golden Gate Park bison\u2019s death remains a mystery"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cwp835zjx5d8o",
-      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "top_news",
-      "url": "npr.org/g-s1-156162",
-      "title": "China's Xi Jinping to host North Korea's Kim Jong Un in state visit"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cwp9d7yn5rygo",
-      "title": "Spain's conservatives celebrate win, but can they reach deal to govern with Vox?"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/11/in-for-fingerprints-out-in-cuffs-san-franciscos-hidden-ice-arrests",
-      "title": "In for fingerprints, out in cuffs: San Francisco\u2019s hidden ICE arrests"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/11/30/californias-notoriously-slow-vote-count-picked-up-the-pace-this-election",
-      "title": "California\u2019s Notoriously Slow Vote Count Picked Up the Pace This Election"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "san_francisco",
-      "url": "sfstandard.com/2026/11/29/49ers-sack-record-nick-bosa-deforest-buckner",
-      "title": "\u2018The moments we live for\u2019: Inside the 49ers\u2019 first 9-sack game in 37 years"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "gaming",
-      "url": "videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its-all-time-highest-steam-concurrent-player-count",
-      "title": "As PC players continue to wait for GTA 6, Red Dead Redemption 2 hits its all-time highest Steam concurrent player count"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "gaming",
-      "url": "videogameschronicle.com/news/todd-howard-says-the-elder-scrolls-6-sentinels-progress-is-where-we-planned-to-be-with-most-of-the-studio-now-on-it",
-      "title": "Todd Howard says The Elder Scrolls 6: Sentinel\u2019s progress is \u2018where we planned to be\u2019, with most of the studio now on it"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "gaming",
-      "url": "kotaku.com/footage-of-eas-cancelled-open-world-star-wars-game-project-orca-appears-to-leak-online-2001001688",
-      "title": "Footage Of EA\u2019s Cancelled Open World Star Wars Game, Project \u2018Orca,\u2019 Appears To Leak Online"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing",
-      "title": "RuneScape devs Jagex suffer data breach, recommend players change passwords and watch out for phishing"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "movies",
-      "url": "deadline.com/2026/11/mckellen-winslet-cox-open-letter-ai-deepfakes-1237235219",
-      "title": "Ian McKellen, Kate Winslet, Brian Cox & Other Stars Press UK Government To Stop \u201cIndustrial-Scale Theft Of Artistic Works\u201d By AI Firms"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "movies",
-      "url": "variety.com/2026/film/markets-festivals/inside-indonesia-next-wave-2027-films-joko-anwar-edwin-1236960656",
-      "title": "Inside Indonesia\u2019s Next Wave: The 2027 Films to Watch, From Joko Anwar\u2019s \u2018Satan\u2019s Slaves 3\u2019 to Kamila Andini\u2019s \u2018Moonflower\u2019"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "movies",
-      "url": "variety.com/2026/film/global/isabelle-huppert-dario-argento-torino-film-festival-1236960738",
-      "title": "Isabelle Huppert Praises Horror Master Dario Argento\u2019s \u2018Unique Way of Portraying Rather Monstrous Aspects of Human Nature\u2019"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/carrie-coon-morgan-spector-gilded-age-dinner-1236960517",
-      "title": "\u2018The Gilded Age\u2019 Stars Carrie Coon and Morgan Spector Break Down That Disastrous Presidential Dinner: \u2018It\u2019s Devastating for Her\u2019"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/candace-cameron-bure-the-view-politics-1236960587",
-      "title": "Candace Cameron Bure Felt \u2018Duped\u2019 After Joining \u2018The View\u2019 Because She Was Told It Was \u2018Steering Away From Politics\u2019: \u2018I Came in a Bit Naive\u2019"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "television",
-      "url": "tvline.com/2326192/what-to-watch-november-30-2026-tv-shows-movies-streaming",
-      "title": "What To Watch Monday: Family Guy Christmas Special, The Voice Top 8, And More"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "software_cs",
-      "url": "thenewstack.io/attribute-aws-ai-spend",
-      "title": "Three AI agents share one IAM role. Which one ran up the bill?"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets",
-      "title": "India\u2019s Astrobase raises $75M to build SpaceX-style reusable rockets"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "software_cs",
-      "url": "thenewstack.io/ai-agent-data-reliability",
-      "title": "Why giving AI agents more data can actually make them less reliable"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates",
-      "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "markets",
-      "url": "cnbc.com/2026/11/30/big-monday-wall-street-analyst-calls-like-spacex.html",
-      "title": "Here are Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Roblox, Goldman Sachs & more"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "markets",
-      "url": "bbc.co.uk/news/articles/cm4gnp924ed8o",
-      "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase"
-    },
-    {
-      "date": "2026-11-30",
-      "section": "markets",
-      "url": "cnbc.com/2026/11/30/affirm-ubs-upgrade-buy.html",
-      "title": "This beaten-down payment stock has strong fundamentals. Buy it now, UBS says"
-    },
     {
       "date": "2026-12-01",
       "section": "top_news",
@@ -1650,6 +1500,156 @@
       "section": "markets",
       "url": "bbc.co.uk/news/articles/cw8r72k8kp0xo",
       "title": "Royal Mail six-day delivery duty may need to change, regulator says"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cm782y0v445do",
+      "title": "Car bomb kills Ukrainian general in centre of Kyiv"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/openai-anthropic-housing-investment-san-francisco",
+      "title": "OpenAI, Anthropic announce $240 million S.F. housing fund"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cw1mdyp0z55po",
+      "title": "Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/11/asia/punch-the-monkey-dies-intl",
+      "title": "Punch the lonely monkey, who captured hearts around the world, has died"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/11/markets/stocks-selloff-asia-ai-fears",
+      "title": "Tech sell-off spreads worldwide as higher interest rates threaten AI boom"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "san_francisco",
+      "url": "sfist.com/2026/12/10/winter-walk-returns-to-union-square-with-european-style-holiday-market",
+      "title": "Winter Walk Returns to Union Square With European-Style Holiday Market"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/11/stewarding-san-franciscos-urban-forest-with-21st-century-tools",
+      "title": "Stewarding San Francisco\u2019s Urban Forest With 21st-Century Tools"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/a-bikers-best-friend",
+      "title": "A biker\u2019s best friend"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/i-hope-crystal-dynamics-just-revealed-lord-of-the-rings-legolas-captures-how-deeply-embarrassing-legolas-is-rather-than-just-reskinning-lara-croft",
+      "title": "I hope Crystal Dynamics' just-revealed Lord of the Rings: Legolas captures how deeply embarrassing Legolas is, rather than just reskinning Lara Croft"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "gaming",
+      "url": "videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots",
+      "title": "Activision confirms The Simpsons: Hit & Run remake developer and shares before-and-after screenshots"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "gaming",
+      "url": "gematsu.com/2026/12/resident-evil-veronica-launches-in-fall-2027",
+      "title": "Resident Evil: Veronica launches in fall 2027"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "gaming",
+      "url": "videogameschronicle.com/news/fromsoftware-reveals-its-next-game-armored-core-prisoners-vigil",
+      "title": "FromSoftware reveals its next game, Armored Core: Prisoner\u2019s Vigil"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "movies",
+      "url": "variety.com/2026/film/global/consumidor-final-wild-tales-diego-peretti-joaquin-furriel-1236972291",
+      "title": "\u2018The Opportunist,\u2019 a Mordant Argentinean \u2018Wild Tales\u2019-Style Thriller, Swooped on by Film Factory"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "movies",
+      "url": "variety.com/2026/film/global/sundance-serra-cercamon-1236971388",
+      "title": "Sundance-Bound \u2018Serra\u2019 Boarded by Cercamon (EXCLUSIVE)"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "movies",
+      "url": "hollywoodreporter.com/movies/movie-news/europe-animation-wants-streaming-quotas-for-cartoons-1236774728",
+      "title": "Europe\u2019s Animation Producers Call for Streaming Quotas for Cartoons, Kids\u2019 Content"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "television",
+      "url": "hollywoodreporter.com/tv/tv-news/david-letterman-conan-obrien-joke-tonight-show-nbc-100-1236774589",
+      "title": "David Letterman, Conan O\u2019Brien Joke About \u2018Tonight Show\u2019 Pasts at \u2018NBC100\u2019 Live Celebration"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "television",
+      "url": "deadline.com/2026/12/family-ties-cast-reunion-nbc100-special-1237247593",
+      "title": "\u2018Family Ties\u2019 Cast Reunites Onstage During \u2018NBC100\u2019 Special: \u201cThank You For Bringing Us All Back Together\u201d"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/justin-timberlake-britney-spears-cheating-memoir-documentary-1236969621",
+      "title": "Justin Timberlake Says He Was \u2018Stunted\u2019 by Britney Spears\u2019 Cheating and Disputes Claims From Her Memoir: \u2018Just Not the Way It Happened\u2019"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "software_cs",
+      "url": "thenewstack.io/anjan-kundavaram-fivetran-interview",
+      "title": "Why Fivetran thinks your AI agents need a dictionary"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "software_cs",
+      "url": "thenewstack.io/cloudflare-artifacts-git-repos",
+      "title": "Cloudflare now creates 500,000 Git repositories a day \u2014 and AI agents are driving the surge"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "software_cs",
+      "url": "arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/11/airbnb-jpmorgan-upgrade-2027.html",
+      "title": "Airbnb is having a strong 2026. Why JPMorgan sees more gains in the new year"
+    },
+    {
+      "date": "2026-12-11",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/c34gnyrvexzpo",
+      "title": "UK economy stalls in October but overall growth robust"
     }
   ]
 }
