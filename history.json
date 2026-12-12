@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "items": [
-    {
-      "date": "2026-12-01",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cw30gv1myq3vo",
-      "title": "US judge pauses planned firing squad execution of Fort Hood attacker"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/11/30/sfpd-blames-civilian-for-police-cruiser-crashing-into-sycamore-bar",
-      "title": "SFPD Blames Civilian for Police Cruiser Crashing Into Sycamore Bar"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cv5y1l4k1gwdo",
-      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "top_news",
-      "url": "npr.org/nx-s1-6058069",
-      "title": "Senate Democrats to pick between Schumer and Van Hollen for their majority leader"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/01/middleeast/israel-committed-war-crimes-un-investigation-intl",
-      "title": "Israel likely committed war crimes in Lebanon, UN investigation says"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/11/30/scandal-lies-secret-tapes-sheng-thaos-trial-closes-this-week-heres-what-to-know",
-      "title": "Scandal, Lies, Secret Tapes: Sheng Thao\u2019s Trial Closes This Week. Here\u2019s What to Know"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/whats-on-now-at-san-francisco-museums-december-2026",
-      "title": "What\u2019s on now at San Francisco museums, December 2026"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/reporters-notebook-valkyries-wnba",
-      "title": "I got behind the scenes with the Valks this season \u2013 we still aren\u2019t friends yet"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "gaming",
-      "url": "eurogamer.net/steam-next-fest-february-2027-cancelled",
-      "title": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/nobodys-forcing-anybody-to-build-anything-they-dont-want-to-bethesda-exec-says-in-latest-attempt-to-suggest-everythings-hunky-dory-amid-xboxs-layoff-heavy-overhaul",
-      "title": "\"Nobody's forcing anybody to build anything they don't want to\", Bethesda exec says in latest attempt to suggest everything's hunky dory amid Xbox's layoff-heavy overhaul"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "gaming",
-      "url": "eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
-      "title": "GTA 6 players on Xbox Series X/S are already 100 percenting Rockstar's massive game and unlocking its 55 achievements, just nine days after release"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "gaming",
-      "url": "videogameschronicle.com/news/hideo-kojima-says-od-is-so-scary-that-not-just-number-one-but-number-two-will-come-out",
-      "title": "Hideo Kojima says OD is so scary that \u2018not just number one, but number two will come out\u2019"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "movies",
-      "url": "variety.com/2026/film/global/willem-dafoe-berlin-film-festival-jury-president-1236961744",
-      "title": "Willem Dafoe to Head Berlin Film Festival Jury"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "movies",
-      "url": "deadline.com/2026/12/cannes-market-first-creator-economy-forum-2027-1237236707",
-      "title": "Cannes Market Jumps On \u2018Obsession\u2019 & \u2018Backrooms\u2019 Wave To Launch First Creator Economy Forum For 2027 Edition"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "movies",
-      "url": "deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527",
-      "title": "Gotham Film Awards: \u2018The Invite\u2019 Takes Best Picture; Four Ties Including Acting Prizes & Director \u2013 Full List"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "television",
-      "url": "variety.com/2026/tv/global/banijay-rights-ceo-cathy-payne-u-s-scripted-growth-traitors-1236961787",
-      "title": "Banijay Rights CEO Cathy Payne Talks U.S. Scripted Growth, Expanding \u2018The Traitors\u2019 and More Industry Consolidation Following All3Media Merger"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "television",
-      "url": "variety.com/2026/tv/global/jenna-coleman-michael-sheen-majesty-itv-queen-elizabeth-i-1236960931",
-      "title": "Jenna Coleman and Michael Sheen to Star in \u2018Majesty,\u2019 ITV Series About Queen Elizabeth I Replacement Myth"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "television",
-      "url": "deadline.com/2026/12/us-studios-address-bbc-netflix-tax-plans-1237236746",
-      "title": "U.S. Studios Say Plans To Force Netflix Subscribers To Fund BBC Would \u201cFundamentally Alter\u201d British TV"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "software_cs",
-      "url": "theregister.com/software/2026/12/01/fancy-a-taste-of-mint-27-its-just-gone-into-testing-and-its-wayland-session-has-graduated/5313426",
-      "title": "Fancy a taste of Mint 27? It's just gone into testing \u2013 and its Wayland session has graduated"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "software_cs",
-      "url": "arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent",
-      "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "software_cs",
-      "url": "thenewstack.io/aws-amplify-coding-agents",
-      "title": "AWS once again tries to make its Amplify app platform a thing"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india",
-      "title": "Amazon is shutting down its Kindle e-book store in India"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
-      "title": "Gen Z is more likely to bet on sports than invest, poll finds"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/01/anthropic-stock-baird-outperform-ai.html",
-      "title": "Anthropic has room to run even as AI sentiment sours, Baird says"
-    },
-    {
-      "date": "2026-12-01",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "title": "China restricts exports of humanoid robots \u2014 and underlying tech"
-    },
     {
       "date": "2026-12-02",
       "section": "top_news",
@@ -1650,6 +1500,156 @@
       "section": "markets",
       "url": "bbc.co.uk/news/articles/c34gnyrvexzpo",
       "title": "UK economy stalls in October but overall growth robust"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cq4gnd3v81dro",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/off-duty-cbp-officer-shoots-kills-person-in-san-francisco",
+      "title": "Off-duty border officer shoots, kills person in San Francisco"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/12/uk/ethel-caterham-oldest-person-dies",
+      "title": "Ethel Caterham, the world\u2019s oldest person, dies at 117 as title passes to an American"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/12/europe/spain-carl-puigdemont-catalan-separatist-intl",
+      "title": "Catalan separatist Carles Puigdemont returns to Spain after years of self-imposed exile"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/ckx28v2x3vzvo",
+      "title": "Move over, James Bond: Canada finally gets its own real-life spies"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/san-francisco-haight-ashbury-fire-three-critical",
+      "title": "1 dead, 2 critically injured in Haight-Ashbury hostage standoff and fire"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/11/san-francisco-supervisors-move-to-cut-taxes-on-high-value-property-sales",
+      "title": "San Francisco Supervisors Move to Cut Taxes on High-Value Property Sales"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/11/former-becerra-newsom-aide-sentenced-to-federal-prison",
+      "title": "Former Becerra, Newsom Aide Sentenced to Federal Prison"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/ask-a-talking-frog-youth-to-turn-his-bangin-choons-down-in-exodus-demo-which-feels-as-mass-effecty-as-youd-think",
+      "title": "Ask a talking frog youth to turn his bangin' choons down in Exodus' demo, which feels as Mass Effecty as you'd think"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "gaming",
+      "url": "videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo",
+      "title": "The Duskbloods is getting a limited edition Nintendo Switch 2 console, Collector\u2019s Edition and amiibo"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "gaming",
+      "url": "pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players",
+      "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/amplitude-reveal-humankind-2s-early-access-release-date-with-a-trailer-about-that-meddling-oaf-mother-nature",
+      "title": "Amplitude reveal Humankind 2's early access release date with a trailer about that meddling oaf, Mother Nature"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "movies",
+      "url": "deadline.com/2026/12/musk-documentary-director-alex-gibney-interview-1237248754",
+      "title": "\u2018Musk\u2019 Director Alex Gibney On Elon\u2019s Attempt To Deny He Was Ever MAGA: \u201cHe\u2019s A Shape Shifter, He\u2019s A Trickster\u201d"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "movies",
+      "url": "variety.com/2026/film/festivals/ruben-ostlund-coldplay-kiss-cam-clip-gender-cliches-dilemmas-1236973085",
+      "title": "Ruben Ostlund on the Coldplay Kiss-Cam Clip, Gender Cliches and a Room Glued to Phones"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "movies",
+      "url": "variety.com/2026/film/global/emmanuel-marres-man-of-his-time-gradiva-louis-delluc-prizes-1236973083",
+      "title": "Emmanuel Marre\u2019s \u2018A Man of His Time,\u2019 Marine Atlan\u2019s \u2018La Gradiva\u2019 Win Louis Delluc Prizes"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/cable-guy-pilot-jake-johnson-damon-wayans-jr-hulu-scrapped-1236973058",
+      "title": "\u2018Cable Guy\u2019 Pilot With Jake Johnson, Damon Wayans Jr. Not Moving Forward at Hulu (EXCLUSIVE)"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "television",
+      "url": "hollywoodreporter.com/tv/tv-news/2027-producers-guild-awards-childrens-sports-shortform-nominees-1236774938",
+      "title": "2027 Producers Guild Awards\u2019 Children\u2019s, Sports and Shortform Nominees Revealed"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/from-final-season-5-production-wrap-1236972577",
+      "title": "\u2018From\u2019 Wraps Production on Fifth and Final Season"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "software_cs",
+      "url": "thenewstack.io/nextlm-restricts-nemotron-ranking",
+      "title": "NextLM switched to a bigger Nvidia AI model \u2014 and performance got worse"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "software_cs",
+      "url": "spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
+      "title": "A One-Page Concept Plan Sketched Out Nigeria\u2019s Minigrid Boom"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "software_cs",
+      "url": "arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles",
+      "title": "VMware now requires \u201centitlement-verified logins\u201d to access support articles"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "software_cs",
+      "url": "spectrum.ieee.org/human-vs-machine-rights",
+      "title": "Humans Have Rights. Machines Do Not"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/10/oracle-stock-financing-earnings.html",
+      "title": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "title": "From sports combos to election contracts, here\u2019s where Kalshi\u2019s big block trades happen"
+    },
+    {
+      "date": "2026-12-12",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes"
     }
   ]
 }
