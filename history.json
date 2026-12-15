@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "items": [
-    {
-      "date": "2026-12-04",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/c8zx9325q13eo",
-      "title": "Five killed in explosives accident at Russian nuclear centre, officials say"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/thomas-paine-western-addition-housing-hearing",
-      "title": "Under oath, leader of troubled S.F. housing complex says \u201cI don\u2019t recall.\u201d"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/04/politics/trump-pac-midterms-campaign-spending",
-      "title": "Trump\u2019s PAC spent $471 million on midterms as Republicans suffered historic losses"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/04/sport/wake-forest-acc-championship",
-      "title": "The smallest school in major college football is on the verge of the biggest season in its history"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cm5y1526nr29o",
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/03/berkeley-parent-joins-class-action-lawsuit-against-google-classroom-ai",
-      "title": "Berkeley Parent Joins Class Action Lawsuit Against Google Classroom AI"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/ice-arrests-outside-san-francisco-county-jail",
-      "title": "Immigration enforcement is watching the S.F. jail"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/04/do-go-chasing-bay-area-waterfalls-where-to-find-popular-local-falls",
-      "title": "Do Go Chasing (Bay Area) Waterfalls: Where to Find Popular Local Falls"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/after-being-handed-halo-amid-xboxs-mass-cuts-activision-acquire-a-relatively-new-studio-to-work-on-the-shooter-series-next-entry",
-      "title": "After being handed Halo amid Xbox's mass cuts, Activision acquire a relatively new studio to work on the shooter series' next entry"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "gaming",
-      "url": "videogameschronicle.com/news/dispatch-season-2-is-in-development-adhoc-studio-has-confirmed",
-      "title": "Dispatch season 2 is in development, AdHoc Studio has confirmed"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/thats-going-to-hit-you-any-minute-now-larian-tease-the-big-multiplayer-divinity-world-changes-you-can-make-that-muck-up-whatever-your-friends-are-doing",
-      "title": "\"That's going to hit you any minute now\": Larian tease the big multiplayer Divinity world changes you can make that muck up whatever your friends are doing"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "gaming",
-      "url": "eurogamer.net/divinity-baldurs-gate-3-choices-linear",
-      "title": "Baldur's Gate 3 dev says there are so many choices in its new game, Divinity, it makes the 2023 RPG seem \"linear\" by comparison"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "movies",
-      "url": "deadline.com/2026/12/federal-tax-credit-hearing-set-trump-1237240450",
-      "title": "Federal Film Tax Credit Gets Jump-Start As GOP Sets Eleventh-Hour Hearing Ahead Of Shutdown Deadline"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "movies",
-      "url": "variety.com/2026/film/news/robert-pattinson-quit-acting-furniture-designer-1236964902",
-      "title": "Robert Pattinson Almost Quit Acting to Become a Furniture Designer but No One Bought His Custom Couches: \u2018That Quashed My Dream\u2019"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "movies",
-      "url": "hollywoodreporter.com/movies/movie-reviews/man-with-the-bag-review-arnold-schwarzenegger-alan-ritchson-1236768857",
-      "title": "\u2018The Man With the Bag\u2019 Review: Arnold Schwarzenegger and Alan Ritchson in a Christmas Movie That Goes Right on the Naughty List"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "television",
-      "url": "deadline.com/2026/12/gb-news-loses-court-battle-ofcom-rishi-sunak-1237240565",
-      "title": "GB News Loses Court Bid To Overturn Fine For Breaking UK Impartiality Rules"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "television",
-      "url": "tvline.com/2335061/ncis-new-york-cupertino-officially-renewed-season-2-cbs",
-      "title": "CBS Officially Renews NCIS: New York And Cupertino For Season 2"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "television",
-      "url": "variety.com/2026/tv/global/mark-rober-schooled-netflix-crunchlabs-trailer-1236965527",
-      "title": "Mark Rober Plays Principal in New Trailer for Netflix, CrunchLabs Series \u2018Schooled!\u2019"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "software_cs",
-      "url": "thenewstack.io/aws-strands-stash-context",
-      "title": "AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
-      "title": "The biggest obstacle to runaway AI is paying for compute"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus",
-      "title": "A former textile factory in Lithuania aims to become Europe\u2019s largest tech campus"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "software_cs",
-      "url": "arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know",
-      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know."
-    },
-    {
-      "date": "2026-12-04",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/04/ford-is-trading-in-the-red-morgan-stanley-says-it-can-bounce-back.html",
-      "title": "This historic automaker is trading in the red. Morgan Stanley says it can stage a comeback"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-      "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown"
-    },
-    {
-      "date": "2026-12-04",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-      "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan"
-    },
     {
       "date": "2026-12-05",
       "section": "top_news",
@@ -1650,6 +1500,156 @@
       "section": "markets",
       "url": "cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
       "title": "A surprising boost: How receivables factoring helped turn Celestica\u2019s cash flow positive"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cjlyd4pxkg47o",
+      "title": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/14/san-francisco-educators-demand-name-of-cbp-officer-who-killed-lowell-teacher",
+      "title": "San Francisco Educators Demand Answers in Fatal Shooting of Lowell Teacher"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cmz9dzz9jzzyo",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/15/world/russia-ukraine-prisoner-swap-intl",
+      "title": "Russia and Ukraine to conduct the biggest prisoner swap of the war"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/15/us/jfk-airport-plane-collision-hnk",
+      "title": "Tails of two planes collide at JFK airport, officials say"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "san_francisco",
+      "url": "sfstandard.com/2026/12/14/cbp-agent-identified-who-fatally-shot-olivia-kim-quinn",
+      "title": "CBP agent who fatally shot Lowell High School educator identified"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/san-francisco-homeless-fund-proposal-proposition-c",
+      "title": "Mayor Lurie wants voters to rejigger homeless spending mandates"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/14/drivers-are-targeted-as-bay-area-immigration-arrests-surge",
+      "title": "Drivers Are Targeted as Bay Area Immigration Arrests Surge"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "gaming",
+      "url": "videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game",
+      "title": "Larian sets Divinity gameplay reveal, says it \u2018makes Baldur\u2019s Gate 3 look like a linear game\u2019"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "gaming",
+      "url": "videogameschronicle.com/features/wuthering-waves-4-0-adds-mechs-underwater-worlds-and-a-year-long-story",
+      "title": "Wuthering Waves 4.0 adds mechs, underwater worlds and a year-long story"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/were-not-saying-our-games-are-hollywood-games-witcher-4-devs-cd-projekt-say-their-celeb-casting-tends-to-be-about-doing-larger-than-life-characters-justice",
+      "title": "\"We're not saying our games are Hollywood games\": Witcher 4 devs CD Projekt say their celeb casting tends to be about doing \"larger-than-life\" characters justice"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "gaming",
+      "url": "eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable",
+      "title": "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "movies",
+      "url": "hollywoodreporter.com/movies/movie-news/gore-verbinski-to-direct-the-saint-reboot-paramount-1236776130",
+      "title": "Gore Verbinski to Direct \u2018The Saint\u2019 Reboot at Paramount"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "movies",
+      "url": "variety.com/2026/film/global/quirino-awards-animation-quirino-industria-tenerife-1236973725",
+      "title": "Tenerife\u2019s Animation Quirino Awards Launch Quirino Industria, Bringing Business and Professional Activities Under One Roof"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "movies",
+      "url": "deadline.com/2026/12/independent-talent-group-results-sienna-equity-deal-year-1237249478",
+      "title": "Independent Talent Group Adds Several Agents & Ups Revenue 15% In Year Of Sienna Private Equity Deal"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "television",
+      "url": "hollywoodreporter.com/tv/tv-news/crystal-lake-renewed-season-2-peacock-1236776358",
+      "title": "\u2018Crystal Lake\u2019 Renewed for Second Season at Peacock"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "television",
+      "url": "hollywoodreporter.com/tv/tv-news/line-of-duty-final-season-7-ending-vicky-mcclure-bbc-show-1236777052",
+      "title": "\u2018Line of Duty\u2019 to End With Season 7"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/lakers-los-angeles-spectrum-sportsnet-tv-rights-1236974690",
+      "title": "Los Angeles Lakers Local TV Rights May Come Up for Bid as Spectrum SportsNet Prepares to Shut Down"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "software_cs",
+      "url": "spectrum.ieee.org/tryengineering-at-20",
+      "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "software_cs",
+      "url": "thenewstack.io/opencode-persistent-javascript-repl",
+      "title": "OpenCode wants to stop AI coding agents from rewriting the same code over and over"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "software_cs",
+      "url": "theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490",
+      "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "software_cs",
+      "url": "arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/crq5vn2nw4jyo",
+      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/c65y150d1n3go",
+      "title": "Pay growth fails to outstrip price rises for first time in more than three years"
+    },
+    {
+      "date": "2026-12-15",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+      "title": "China's economy shows continued weakness in November as key economic indicators disappoint"
     }
   ]
 }
