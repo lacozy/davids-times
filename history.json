@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "items": [
-    {
-      "date": "2026-12-05",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cwvg2vqem094o",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/04/it-hurts-oakland-fans-mourn-roots-soccer-club-after-sudden-closure",
-      "title": "\u2018It Hurts\u2019: Oakland Fans Mourn Roots Soccer Club After Sudden Closure"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/04/asia/pakistan-hostage-balochistan-latam-intl",
-      "title": "Militants storm Canadian-run mine in Pakistan, killing five and seizing foreign hostages"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
-      "title": "Iran claims US F-16 that crashed near Strait of Hormuz likely downed by friendly fire"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/c63rgz4d957qo",
-      "title": "UK's spy agency chief accuses Russia of sabotage, assassinations and cyber attacks"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/04/no-more-addictive-feeds-how-california-plans-to-restrict-social-media-for-teens-in-2027",
-      "title": "No More \u2018Addictive Feeds\u2019? How California Plans to Restrict Social Media for Teens in 2027"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/dani-butler-was-everyones-friend",
-      "title": "Danette \u2018Dani\u2019 Butler was everyone\u2019s friend"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/sf-jail-death-fite",
-      "title": "50-year-old man dies in San Francisco jail"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "gaming",
-      "url": "ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
-      "title": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "gaming",
-      "url": "pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards",
-      "title": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/honking-geese-arent-the-only-danger-in-north-shore-an-atmospheric-coming-of-age-adventure-about-ice-skating-through-rural-canada",
-      "title": "Honking geese aren\u2019t the only danger in North Shore, an \"atmospheric coming-of-age adventure\" about ice skating through rural Canada"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/motive-studios-iron-man-flies-towards-a-2027-release-date-with-a-reveal-trailer-full-of-neat-flying-and-groan-worthy-quips",
-      "title": "Motive Studio's Iron Man flies towards a 2027 release date with a reveal trailer full of neat flying and groan-worthy quips"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "movies",
-      "url": "deadline.com/2026/12/2026-ida-documentary-awards-winners-list-1237241392",
-      "title": "IDA Documentary Awards: \u2018Concrete Land\u2019 Takes Top Award; \u2018A Fox Under A Pink Moon,\u2019 \u2018American Doctor,\u2019 \u2018Rehearsals For A Revolution\u2019 Claim Prizes"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "movies",
-      "url": "deadline.com/2026/12/backrooms-2-kane-parsons-a24-deals-1237241093",
-      "title": "What\u2019s Up With \u2018Backrooms 2\u2019? Kane Parsons Might See $60M Between A24 First Look & Sequel Deals"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "movies",
-      "url": "variety.com/2026/film/global/lumiere-festival-thierry-fremaux-2027-edition-buenos-aires-1236966525",
-      "title": "France\u2019s Lumi\u00e8re Festival, Led by Thierry Fr\u00e9maux, Announces 2027 Edition in Buenos Aires"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "television",
-      "url": "hollywoodreporter.com/tv/tv-news/meghann-fahy-smokeshow-drama-netflix-1236769715",
-      "title": "Meghann Fahy to Star in \u2018Smokeshow\u2019 Drama in the Works at Netflix"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/buzzfeed-tv-launch-free-streaming-byron-allen-localnow-1236965638",
-      "title": "BuzzFeed TV Is Coming: Here\u2019s Byron Allen\u2019s Plan to Reinvent Struggling Company as Free Streaming Platform"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/rosalyn-durant-new-espn-role-weave-sports-throughout-disney-1236965663",
-      "title": "Rosalyn Durant\u2019s New ESPN Role Aims to Weave Sports Throughout Disney"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "software_cs",
-      "url": "thenewstack.io/kubernetes-ai-agent-approvals",
-      "title": "What keeps CTOs up at night? An AI agent\u2019s next move."
-    },
-    {
-      "date": "2026-12-05",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "software_cs",
-      "url": "spectrum.ieee.org/anthropic-ipo-security",
-      "title": "Anthropic\u2019s Claude Still Falls for Old Jailbreak Exploits"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "software_cs",
-      "url": "theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
-      "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "markets",
-      "url": "bbc.co.uk/news/articles/cqgm340l8x41o",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/04/nvidia-broadcom-micron-profit-growth.html",
-      "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?"
-    },
-    {
-      "date": "2026-12-05",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/04/as-tech-stocks-tank-options-bulls-find-new-hero-in-overlooked-cyber-etfs.html",
-      "title": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer"
-    },
     {
       "date": "2026-12-06",
       "section": "top_news",
@@ -1650,6 +1500,156 @@
       "section": "markets",
       "url": "cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
       "title": "China's economy shows continued weakness in November as key economic indicators disappoint"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/16/asia/china-xi-trump-ai-chips-intl",
+      "title": "Trump told Xi he was \u2018willing to export\u2019 more chips to China, Beijing\u2019s foreign ministry says"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/olivia-kim-quinn-2023-road-rage-investigation",
+      "title": "Does Olivia Kim Quinn\u2019s 2023 road rage matter legally? Attorneys say no, mostly."
+    },
+    {
+      "date": "2026-12-16",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cqkgr5yeze9po",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/16/business/states-sue-ai-companies",
+      "title": "States sue AI companies to block \u2018out-of-control\u2019 models"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/c3rrgyz9gj4qo",
+      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "san_francisco",
+      "url": "sfist.com/2026/12/15/dash-cam-video-from-inside-sf-teachers-car-captures-entire-road-rage-incident-and-rageful-screams",
+      "title": "Dash Cam Video From Inside SF Teacher's Car Captures Entire Road-Rage Incident, and Rageful Screams"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/16/nvidia-and-ramageddon-why-gamers-are-beefing-with-ai",
+      "title": "Nvidia and RAMageddon: Why Gamers Are Beefing With AI"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/uc-law-noise-complaints-go-ignored",
+      "title": "\u2018It\u2019s ruined my life\u2019: UC Law noise complaints go ignored by city, state and university"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "gaming",
+      "url": "eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
+      "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode",
+      "title": "Following a big 1.0 launch, Grinding Gear are tweaking Path of Exile 2's flawed Shadow and Duelist classes and rebalancing the oddball Conqueror's League strategy mode"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "gaming",
+      "url": "videogameschronicle.com/news/saros-actor-rahul-kohli-says-discrimination-makes-him-not-want-to-star-in-any-more-games-i-dont-like-the-community",
+      "title": "Saros actor Rahul Kohli says discrimination makes him not want to star in any more games: \u2018I don\u2019t like the community\u2019"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "gaming",
+      "url": "videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games",
+      "title": "Nintendo is reportedly toughening its Switch eShop guidelines to prevent \u2018slop\u2019 and clone games"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "movies",
+      "url": "hollywoodreporter.com/movies/movie-news/rotterdam-2027-iffr-liminal-diy-film-barcelona-first-look-1236777048",
+      "title": "\u2018Liminal\u2019 Is an Atmospheric DIY Film Shot Guerrilla-Style in Barcelona (Exclusive Rotterdam First Look)"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "movies",
+      "url": "variety.com/2026/film/global/gus-van-sant-berlinale-honorary-golden-bear-1236975696",
+      "title": "Gus Van Sant to Receive Berlinale\u2019s Honorary Golden Bear"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "movies",
+      "url": "deadline.com/2026/12/hungary-nfi-chief-film-incentive-dune-part-three-hub-1237251961",
+      "title": "\u2018Dune: Part Three\u2019 Filming Hub Hungary Names New Film Institute Chief After $184M Incentive Boost"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/timothy-busfield-sex-abuse-case-refiled-1236976160",
+      "title": "Timothy Busfield Faces Renewed Charges in Child Sex Abuse Case"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/the-pitt-shawn-hatosy-elisabeth-moss-the-break-in-peacock-1236975603",
+      "title": "\u2018The Pitt\u2019 Star Shawn Hatosy Joins Elisabeth Moss in \u2018The Break-In\u2019 Limited Series at Peacock"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "television",
+      "url": "hollywoodreporter.com/tv/tv-news/swat-exiles-season-2-starz-1236777206",
+      "title": "\u2018SWAT Exiles\u2019 Season 2 a Go at Starz"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "software_cs",
+      "url": "thenewstack.io/nvidia-nemotron-decision-model",
+      "title": "Nvidia\u2019s new Nemotron decision model gives AI agents two modes to choose from"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "software_cs",
+      "url": "thenewstack.io/ai-agents-rust-migration",
+      "title": "AI rewrote legacy code and passed 4,339 tests \u2014 but the job wasn\u2019t done"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew",
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "software_cs",
+      "url": "spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
+      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/15/big-tuesday-wall-street-calls-like-nvidia.html",
+      "title": "Here are Tuesday's biggest analyst calls: Nvidia, CoreWeave, Microsoft, Oracle, Tyson Foods, Broadcom & more"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/16/hsbc-upgrades-general-motors-stock-buy.html",
+      "title": "Automobile stocks are struggling. This one is a buy, HSBC says"
+    },
+    {
+      "date": "2026-12-16",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/ck1ewx698w3qo",
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs"
     }
   ]
 }
