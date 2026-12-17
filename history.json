@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "items": [
-    {
-      "date": "2026-12-06",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/06/politics/chuck-schumer-retires-senator",
-      "title": "Chuck Schumer to retire in 2028, ending nearly half-century career in politics"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/tenderloin-tiny-movie-house-opens-soon",
-      "title": "Good art comes in small packages: A Tenderloin (tiny) movie house opens soon"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/06/us/fort-hood-gunman-nidal-hasan-timeline",
-      "title": "Fort Hood gunman Nidal Hasan is dead in first US military execution in 65 years. A timeline of the case"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cmy0e526n42jo",
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cmkgk17zkgqeo",
-      "title": "Hamas military chief killed in overnight Gaza strike"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/05/bay-area-lawmakers-demand-answers-after-trump-shifts-money-slated-for-alameda-veterans-clinic-to-oklahoma",
-      "title": "Bay Area Lawmakers Demand Answers After Trump Shifts Money Slated for Alameda Veterans Clinic to Oklahoma"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/san-francisco-bay-view-newspaper-50th-anniversary",
-      "title": "\u2018A labor of love\u2019: The Bayview\u2019s oldest newspaper turns 50"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/05/openai-faces-un-human-rights-complaint-over-growing-climate-footprint",
-      "title": "OpenAI Faces UN Human Rights Complaint Over Growing Climate Footprint"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "gaming",
-      "url": "pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios",
-      "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/how-a-keen-ear-helped-save-thief-the-dark-project-remastered-from-a-potential-copyright-showdown-with-silent-hill",
-      "title": "How a \"keen ear\" helped save Thief: The Dark Project Remastered from a potential copyright showdown with Silent Hill"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/alien-trilogy-the-90s-shooter-which-handed-you-a-gun-pointed-at-the-xenomorph-and-said-good-luck-is-getting-the-nightdive-remaster-treatment",
-      "title": "Alien Trilogy, the 90s shooter which handed you a gun, pointed at the Xenomorph and said good luck, is getting the Nightdive remaster treatment"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "gaming",
-      "url": "ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions",
-      "title": "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "movies",
-      "url": "hollywoodreporter.com/movies/movie-news/road-house-2-jake-gyllenhaal-sequel-release-date-trailer-1236770128",
-      "title": "Jake Gyllenhaal\u2019s \u2018Road House 2\u2019 Sets 2027 Release and Debuts First 8 Minutes"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "movies",
-      "url": "hollywoodreporter.com/movies/movie-news/laurence-rosenthal-dead-becket-man-la-mancha-fantasy-island-1236770107",
-      "title": "Laurence Rosenthal, Composer on \u2018Becket,\u2019 \u2018Man of La Mancha\u2019 and \u2018Fantasy Island,\u2019 Dies at 100"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "movies",
-      "url": "variety.com/2026/film/news/jesse-eisenberg-utter-blowhard-actor-famous-wrong-reasons-1236966732",
-      "title": "Jesse Eisenberg Says He Once Worked With an \u2018Utter Blowhard\u2019 Actor Who\u2019s Famous for \u2018All the Wrong Reasons\u2019: \u2018My Biggest Fear Is to Become That Person\u2019"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "television",
-      "url": "deadline.com/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone-paramount-plus-1237241325",
-      "title": "\u2018Frisco King\u2019: Samuel L. Jackson & Sylvester Stallone In New Clip For Paramount+ Series From Taylor Sheridan"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "television",
-      "url": "tvline.com/2335536/what-to-watch-december-6-2026-tv-shows-movies-streaming",
-      "title": "What To Watch Sunday: Tracker And Marshals Fall Finales, The Chosen Season 6 Finale, And More"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "television",
-      "url": "hollywoodreporter.com/tv/tv-news/watch-texas-georgia-sec-championship-game-2026-free-streams-1236769292",
-      "title": "Where to Watch Texas vs. Georgia SEC Championship Game Online"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "software_cs",
-      "url": "spectrum.ieee.org/robot-sounds",
-      "title": "The Ups and Downs of Robot Sounds"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "software_cs",
-      "url": "thenewstack.io/openai-spacex-grok-build",
-      "title": "\u201cThis is a nothingburger\u201d: OpenAI and SpaceX end 3-month standoff, but Grok Build subscribers will pay extra for GPT models"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "software_cs",
-      "url": "thenewstack.io/ai-agent-trust-gap",
-      "title": "We have high output but low confidence: 11 leaders on the AI agent trust problem"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
-      "title": "YouTube says it\u2019s cutting off \u2018fully AI\u2019 tracks from subscription payouts"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/05/stocks-to-buy-before-2026-ends.html",
-      "title": "Buy these stocks before 2026 ends, Bank of America says"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "markets",
-      "url": "bbc.co.uk/news/articles/cwm2j1j8j2g1o",
-      "title": "Business secretary warns against laws to slow AI development"
-    },
-    {
-      "date": "2026-12-06",
-      "section": "markets",
-      "url": "bbc.co.uk/news/articles/ck879lwz3xl9o",
-      "title": "Warren Buffett made billions - here's what you can learn from his approach to money"
-    },
     {
       "date": "2026-12-07",
       "section": "top_news",
@@ -1650,6 +1500,156 @@
       "section": "markets",
       "url": "bbc.co.uk/news/articles/ck1ewx698w3qo",
       "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/c6x2wvzz2ez1o",
+      "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/17/what-happens-after-you-flush-inside-the-hidden-second-life-of-bay-area-wastewater",
+      "title": "What Happens After You Flush? Inside the Hidden Second Life of Bay Area Wastewater"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/17/uk/britain-house-of-lords-replaced-senate-intl",
+      "title": "Britain\u2019s prime minister unveils plan to replace centuries-old House of Lords with elected senate"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/ck9d77qdlw15o",
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/17/business/european-commission-fines-tiktok-intl",
+      "title": "Europe slaps TikTok with record $2 billion fine over addictive design"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "san_francisco",
+      "url": "sfist.com/2026/12/16/sfpd-recover-manifesto-da-announces-murder-charges-in-haight-ashbury-killings",
+      "title": "SFPD Recover Manifesto, DA Announces Murder Charges in Haight-Ashbury Killings"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/16/oakland-approves-a-13-million-police-technology-contract-with-axon-enterprise",
+      "title": "Oakland Approves a $13 Million Police Technology Contract With Axon Enterprise"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/anthropic-ai-hunger-strike-elliot-callender",
+      "title": "\u2018Late stage\u2019: Anthropic hunger striker is down 28 pounds, and weaker"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/the-long-dark-2s-new-fire-system-is-a-cut-above-most-survival-games-and-i-already-adore-it-even-though-its-going-to-get-me-killed",
+      "title": "The Long Dark 2's new fire system is a cut above most survival games, and I already adore it even though it's going to get me killed"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/star-wars-knights-of-the-old-republic-remake-devs-saber-were-reportedly-asked-to-pay-to-keep-their-trailer-in-the-game-awards-after-it-leaked",
+      "title": "Star Wars: Knights of the Old Republic remake devs Saber were reportedly asked to pay to keep their trailer in the Game Awards after it leaked"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "gaming",
+      "url": "eurogamer.net/star-citizen-squadron-42-release-date-hollywood-actors",
+      "title": "11 years later, Star Citizen spin-off Squadron 42 gets a release date, but it's struggling to hide its age"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "gaming",
+      "url": "videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival",
+      "title": "Original Halo veteran joins Activision\u2019s new Halo studio for franchise revival"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "movies",
+      "url": "variety.com/2026/film/awards/london-critics-circle-film-awards-2027-nominations-1236977739",
+      "title": "\u2018The Odyssey\u2019 and \u2018The Invite\u2019 Lead London Critics\u2019 Circle Film Awards Nominations"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "movies",
+      "url": "variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683",
+      "title": "Shinkai Makoto Reveals \u2018Suzume\u2019 Follow-Up Is Titled \u2018Window Between Us,\u2019 Sets 2027 Japan Release"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "movies",
+      "url": "deadline.com/2026/12/cast-crew-hugh-bonneville-film-tragedy-man-payment-delay-1237251866",
+      "title": "Cast & Crew On Hugh Bonneville Film \u2018Tragedy Man\u2019 Face Wait For Payment Amid Funding Issues"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "television",
+      "url": "variety.com/2026/tv/global/jimmy-kimmel-thanks-trump-abc-show-renewal-1236977734",
+      "title": "Jimmy Kimmel Thanks Trump for ABC Show Renewal: \u2018Without You, I Would Be at Home Enjoying My Life\u2019"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "television",
+      "url": "tvline.com/2348859/survivor-51-finale-recap-episode-13-sharonda-wins",
+      "title": "Survivor 51 Finale Recap: The Jury Gets It Right"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/michael-mckean-edie-falco-fox-katie-greaves-1236977087",
+      "title": "Michael McKean Joins Edie Falco in Fox Legal Drama \u2018Katie Greaves\u2019"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "software_cs",
+      "url": "thenewstack.io/gemini-titanium-cybersecurity-model",
+      "title": "Google gave researchers 48 hours with Gemini Titanium \u2014 they found more than 100 zero-days"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x",
+      "title": "Moonshots, money, and the minds behind Silicon Valley\u2019s biggest bets: StrictlyVC at Google X"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video",
+      "title": "How Higgsfield built a fast-growing business around AI video"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "software_cs",
+      "url": "thenewstack.io/opensearchcon-2027-europe-speaker-proposals",
+      "title": "Developers are putting AI agents to work. Can they see the full picture?"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/17/jpmorgan-says-wells-fargo-is-best-bank-to-buy-as-sector-struggles.html",
+      "title": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why"
+    },
+    {
+      "date": "2026-12-17",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/17/array-has-struggled-in-2026-it-may-bounce-back-morgan-stanley-says.html",
+      "title": "This solar stock has struggled in 2026, but is on the verge of a comeback, Morgan Stanley says"
     }
   ]
 }
