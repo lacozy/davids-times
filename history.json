@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "items": [
-    {
-      "date": "2026-12-09",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cr782q4gv2glo",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/nancy-pelosi-farewell-speech-san-francisco",
-      "title": "Nancy Pelosi talks children, America\u2019s future and threat of AI in farewell speech"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/08/economy/trump-email-fed-board-rate-cut",
-      "title": "Trump aide emailed Fed\u2019s board urging lower rates"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/c6jd7pxmzzxno",
-      "title": "AOC puts White House ambitions on hold with safer bet on Senate run"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/08/politics/ocasio-cortez-senate-run-2028-presidential",
-      "title": "Why AOC chose the Senate instead of a 2028 presidential campaign"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/08/california-health-officials-report-88-flu-related-deaths-early-illness-surge-in-bay-area",
-      "title": "California Health Officials Report 88 Flu-Related Deaths, Early Illness Surge in Bay Area"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/san-francisco-millionaires-luxury-anthropic-ipo",
-      "title": "Chefs and clubs and homes, oh my! San Francisco\u2019s new AI rich go shopping."
-    },
-    {
-      "date": "2026-12-09",
-      "section": "san_francisco",
-      "url": "sfstandard.com/2026/12/08/sf-proposes-permanent-castro-home-lgbtq-history-museum",
-      "title": "SF proposes permanent Castro home for LGBTQ+ history museum"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "gaming",
-      "url": "videogameschronicle.com/news/injustice-3-art-and-screenshots-appear-to-have-leaked-before-a-potential-reveal-at-the-game-awards",
-      "title": "Injustice 3 art and screenshots appear to have leaked before a potential reveal at The Game Awards"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "gaming",
-      "url": "videogameschronicle.com/news/south-of-midnight-is-being-adapted-into-a-tv-show-by-barack-and-michelle-obamas-production-company",
-      "title": "South of Midnight is being adapted into a TV show by Barack and Michelle Obama\u2019s production company"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
-      "title": "Star Wars Galactic Racer's first major update, Speed Legends, adds two new podracers Sebulba merked in episode one and private multiplayer lobbies"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "gaming",
-      "url": "eurogamer.net/sonys-cut-off-point-for-new-playstation-games-ordering-discs-is-reportedly-less-than-a-year-away",
-      "title": "Sony's cut-off point for new PlayStation games ordering discs is reportedly less than a year away"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "movies",
-      "url": "hollywoodreporter.com/movies/movie-news/national-film-registry-avengers-blair-witch-project-batman-1236769625",
-      "title": "\u2018There Will Be Blood,\u2019 \u2018Stand by Me,\u2019 \u2018Rain Man,\u2019 \u2018The Blair Witch Project,\u2019 \u2018The Avengers\u2019 Enter National Film Registry"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "movies",
-      "url": "variety.com/2026/film/columns/taylor-swift-surprise-appearance-academy-chanel-womens-luncheon-1236969465",
-      "title": "Taylor Swift Makes Surprise Appearance at Academy and Chanel Women\u2019s Luncheon in Los Angeles"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "movies",
-      "url": "variety.com/2026/film/global/dubai-film-tv-rebate-1236969823",
-      "title": "Dubai Launches 40% Film and TV Rebate Amid Push to Boost Role as an Entertainment Industry Hub"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/cnbc-alpha-launch-subscription-service-streaming-investors-1236969837",
-      "title": "CNBC Readies Launch of \u2018Alpha\u2019 Subscription Service for Everyday Investors"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/ncis-origins-season-3-cote-de-pablos-return-ziva-1236969730",
-      "title": "\u2018NCIS: Origins\u2019 Season 3 to Conclude With Cote De Pablo\u2019s Return as Ziva David"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "television",
-      "url": "hollywoodreporter.com/tv/tv-news/rockford-files-trailer-david-boreanaz-nbc-1236772101",
-      "title": "\u2018Rockford Files\u2019 Trailer Gets Jim Rockford Out of Prison and Into Trouble"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "software_cs",
-      "url": "arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand",
-      "title": "Microsoft president says AI models converse using \"language\" humans don't understand"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing",
-      "title": "Reflection Robotics\u2019 new model aims to one-shot electronics manufacturing"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "software_cs",
-      "url": "thenewstack.io/anthropic-agent-identity-wag",
-      "title": "Anthropic wants to kill shared API keys \u2014 and give AI agents their own identities"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/09/spotify-lays-off-400-people-as-part-of-broad-restructuring-exercise",
-      "title": "Spotify lays off 400 people as part of broad restructuring exercise"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/09/robinhood-stock-piper-sandler-selloff.html",
-      "title": "Robinhood has plunged 40% in three months. Why Piper Sandler thinks the sell-off is overdone"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "markets",
-      "url": "bbc.co.uk/news/articles/cq1j62w4drdgo",
-      "title": "JCB boss called before MPs over claims its diggers are being sold to Russia"
-    },
-    {
-      "date": "2026-12-09",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/08/ttm-technologies-stock-valuation.html",
-      "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock"
-    },
     {
       "date": "2026-12-10",
       "section": "top_news",
@@ -1650,6 +1500,156 @@
       "section": "markets",
       "url": "cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
       "title": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cqp9d9l7lxr5o",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/sfpd-says-off-duty-cbp-officer-called-911-only-after-shooting-olivia-kim-quinn",
+      "title": "SFPD says off-duty CBP officer called 911 only after shooting Olivia Kim Quinn"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl",
+      "title": "Iran bans GTA VI over drug use, sexual content and \u201cunconventional relationships\u201d"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/c8r4g4v691xgo",
+      "title": "Serbia seeks international help to investigate factory explosion"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/20/politics/senate-vote-ndaa-fisa-college-sports-hnk",
+      "title": "Senate passes college sports overhaul and key surveillance bill at the 11th hour"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/19/lawyer-for-detained-usf-nursing-professor-says-ice-skipped-required-review",
+      "title": "Lawyer for Detained USF Nursing Professor Says ICE Skipped Required Review"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "san_francisco",
+      "url": "sfist.com/2026/12/19/former-ai-safety-researcher-hospitalized-ending-26-day-hunger-strike-at-anthropic-hq",
+      "title": "Former AI Safety Researcher Hospitalized, Ending 26-Day Hunger Strike at Anthropic HQ"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "san_francisco",
+      "url": "sfstandard.com/2026/12/19/senate-passes-valkyries-resolution-ted-cruz-adam-schiff",
+      "title": "Senate passes Valkyries resolution, unchanged, a day after Ted Cruz blocked it"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
+      "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "gaming",
+      "url": "pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out",
+      "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
+      "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "gaming",
+      "url": "pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is",
+      "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "movies",
+      "url": "variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202",
+      "title": "Zendaya Sent Denis Villeneuve an Episode of \u2018Euphoria\u2019 Before Auditioning for \u2018Dune\u2019: \u2018I Know I Did Disney Before, But I Can Do Other Things!\u2019"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "movies",
+      "url": "variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451",
+      "title": "Timoth\u00e9e Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on \u2018SNL\u2019 for Variety\u2019s Actors on Actors Parody"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "movies",
+      "url": "hollywoodreporter.com/movies/movie-news/kat-dennings-nick-norahs-infinite-playlist-studio-upper-arms-1236780815",
+      "title": "Kat Dennings Says \u2018Nick and Norah\u2019s Infinite Playlist\u2019 Studio Wanted Her Upper Arms Covered in Costume \u201cTo Make Sure I Didn\u2019t Look Too Fat\u201d"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "television",
+      "url": "deadline.com/2026/12/boston-blue-amaury-nolasco-recast-1237255052",
+      "title": "\u2018Boston Blue\u2019 Creator Explains Casting Change As Amaury Nolasco Takes Role"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "television",
+      "url": "deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172",
+      "title": "Michael Che Tricks Colin Jost Into Taking Shot On \u2018SNL\u2019s Final Weekend Update Of 2026: \u201cDon\u2019t Tell The FCC\u201d"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "television",
+      "url": "tvline.com/2347384/smallville-inspired-by-unmade-pilot-batman-series-bruce-wayne",
+      "title": "Smallville Was Inspired By An Unmade Pilot For A Batman Series"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "software_cs",
+      "url": "thenewstack.io/anthropic-rattle-verified-language",
+      "title": "Anthropic built a programming language to verify AI-generated code \u2014 but there\u2019s a catch"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "software_cs",
+      "url": "thenewstack.io/ai-code-review-rubric-2",
+      "title": "One engineer just rebuilt code review around his AI outages. Here\u2019s why it matters for reviewers."
+    },
+    {
+      "date": "2026-12-20",
+      "section": "software_cs",
+      "url": "spectrum.ieee.org/california-deepfake-law",
+      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+      "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+      "title": "New Berkshire buys push its Delta stake above 10%"
+    },
+    {
+      "date": "2026-12-20",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid"
     }
   ]
 }
