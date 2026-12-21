@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "items": [
-    {
-      "date": "2026-12-10",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/10/europe/putin-annual-press-conference-nukes-melania-trump-ukraine-intl",
-      "title": "Putin talks nukes, Ukraine and Melania Trump in epic annual end-of-year conference"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "san_francisco",
-      "url": "sfist.com/2026/12/09/humpday-headlines-three-missing-after-boat-capsizes",
-      "title": "Humpday Headlines: Three Missing After Boat Capsized Near Golden Gate"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/09/politics/american-bar-association-accreditation-revoked-education-department",
-      "title": "Trump administration withdraws American Bar Association\u2019s authority to accredit law schools"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cw772ynrdl03o",
-      "title": "UK government blocks Eritrean nationals from visiting country"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/c3y0x45nk08ro",
-      "title": "Mamdani apologised for response to subway attack, community leaders say"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/dueling-flock-laws-sherrill-mccoy-fielder",
-      "title": "30 days or 3 minutes? S.F. supervisors propose dueling restrictions on Flock data."
-    },
-    {
-      "date": "2026-12-10",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/09/baristas-accuse-blue-bottle-of-union-busting-over-berkeley-cafe-closure",
-      "title": "Baristas Accuse Blue Bottle of \u2018Union-Busting\u2019 Over Berkeley Cafe Closure"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/09/magnitude-3-6-earthquake-centered-near-colma-jolts-bay-area",
-      "title": "Magnitude 3.6 Earthquake Centered Near Colma Jolts Bay Area"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/gta-6s-online-mode-may-not-arrive-until-summer-2027-or-later-report-claims-which-would-give-rockstar-a-nice-window-to-get-pc-folks-on-board-beforehand",
-      "title": "GTA 6's online mode may not arrive until summer 2027 or later, report claims, which would give Rockstar a nice window to get PC folks on board beforehand"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/twin-peaks-is-finally-getting-an-official-videogame-with-the-david-lynch-estates-blessing-and-its-an-isometric-adventure-set-in-the-black-lodge",
-      "title": "Twin Peaks is finally getting an official videogame with the David Lynch estate's blessing, and it's an isometric adventure set in the Black Lodge"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "gaming",
-      "url": "ign.com/articles/gta-6-82-year-old-player-retirement-home",
-      "title": "GTA 6 Finds an Unlikely Fanbase in a French Retirement Home, and They\u2019ve All Fallen in Love With Jason"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "gaming",
-      "url": "eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios",
-      "title": "Ubisoft to receive nearly $500m more from Tencent as it increases stake in subsidiary that controls Assassin's Creed, Rainbow Six and Far Cry"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "movies",
-      "url": "variety.com/2026/film/global/berlinale-the-housekeeper-return-of-stanley-atwell-1236970720",
-      "title": "Berlinale World Premieres Include \u2018The Housekeeper\u2019 Starring Anthony Hopkins, \u2018Return of Stanley Atwell\u2019 With Nicholas Galitzine and Beatles Series \u2018Hamburg Days\u2019"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "movies",
-      "url": "deadline.com/2026/12/river-gallo-superfake-cast-first-look-aphrodite-armstrong-1237246553",
-      "title": "River Gallo\u2019s \u2018Superfake\u2019 Sets Cast & Unveils First-Look"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "movies",
-      "url": "variety.com/2026/film/global/sol-bondy-fred-burle-max-ophuls-1236971148",
-      "title": "Sol Bondy and Fred Burle, Producers on \u2018Holy Spider\u2019 and \u2018The Secret Agent,\u2019 to Be Honored by Max Oph\u00fcls Film Festival (EXCLUSIVE)"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "television",
-      "url": "variety.com/2026/tv/global/black-doves-renewed-season-3-at-netflix-1236970094",
-      "title": "\u2018Black Doves\u2019 Renewed for Season 3 at Netflix"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "television",
-      "url": "tvline.com/2341648/scrubs-season-2-finale-explained-jd-elliot-reunion-season-3-renewal",
-      "title": "Scrubs' Zach Braff And Showrunner Unpack J.D. And Elliot Finale Cliffhanger As Season 3 Renewal Remains Uncertain"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "television",
-      "url": "variety.com/2026/streaming/news/streaming-diversity-women-ucla-hollywood-report-1236968182",
-      "title": "Women Get More Lead Roles on Streaming Shows but Diversity Still Lags, Finds UCLA Hollywood Report"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "software_cs",
-      "url": "theregister.com/public-sector/2026/12/10/uk-public-sectors-annual-microsoft-bill-tops-2b/5315526",
-      "title": "UK public sector's annual Microsoft bill tops \u00a32B"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "software_cs",
-      "url": "thenewstack.io/proton-lumo-code-privacy",
-      "title": "Proton takes on Claude Code with Lumo Code, a \u201cprivacy-first\u201d open-source coding agent"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "software_cs",
-      "url": "spectrum.ieee.org/future-proof-careers-ai",
-      "title": "How to Future-Proof Careers in the Age of AI"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss",
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/10/target-goldman-sachs-sell-rating.html",
-      "title": "Target shares have been stellar this year. Goldman Sachs says it's time to sell"
-    },
-    {
-      "date": "2026-12-10",
-      "section": "markets",
-      "url": "bbc.co.uk/news/articles/cw8r72k8kp0xo",
-      "title": "Royal Mail six-day delivery duty may need to change, regulator says"
-    },
     {
       "date": "2026-12-11",
       "section": "top_news",
@@ -1650,6 +1500,156 @@
       "section": "markets",
       "url": "cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/c3y00rpvzy8yo",
+      "title": "Four Seasons frontman Frankie Valli dies aged 92"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "san_francisco",
+      "url": "sfist.com/2026/12/20/person-fatally-struck-by-n-judah-train-in-inner-sunset-late-saturday-night",
+      "title": "Person Fatally Struck by N Judah Train in Inner Sunset Late Saturday Night"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cqp88nw0nxyyo",
+      "title": "China threatens 'measures' against US laws to restrict AI chip exports"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
+      "title": "OpenAI shuts down experimental model after agents wrote poetry, created a \u2018daughter\u2019 and held virtual wedding"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/20/middleeast/lebanon-killed-hezbollah-beirut-intl",
+      "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "san_francisco",
+      "url": "sfist.com/2026/12/20/sf-giants-held-annual-team-party-at-drag-show-night-before-mlb-banned-pride-uniforms",
+      "title": "SF Giants Held Annual Team Party at Drag Show Night Before MLB Banned Pride Uniforms"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/tax-the-rich",
+      "title": "Oligarchs 2.0: The crusade to tax the rich reaches a moment of truth"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/21/california-prison-higher-education-push-expands-to-san-quentin",
+      "title": "California Prison Higher Education Push Expands to San Quentin"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew",
+      "title": "Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026",
+      "title": "Hooded Horse release new trailer for long-awaited space RTS Falling Frontier, with the devs now working on a demo after a \"huge and productive\" 2026"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "gaming",
+      "url": "ign.com/articles/kotor-remake-writing-changes-kotor-2-books",
+      "title": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "gaming",
+      "url": "ign.com/articles/dragon-warrior-monsters-2-taras-adventure",
+      "title": "Dragon Warrior Monsters 2: Tara's Adventure"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "movies",
+      "url": "variety.com/2026/film/global/godfather-movies-corleone-global-tourism-map-mayor-1236981177",
+      "title": "\u2018The Godfather\u2019 Movies Put Corleone on Global Tourism Map, but Town\u2019s Mayor Is Not Pleased"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "movies",
+      "url": "variety.com/2026/film/news/squid-game-lee-jung-jae-ex-alibaba-chief-fan-luyuan-china-jv-1236981173",
+      "title": "\u2018Squid Game\u2019 Star Lee Jung-jae\u2019s Artist Company Teams With Former Alibaba Entertainment Chief Fan Luyuan on Korea-China Joint Venture"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "movies",
+      "url": "deadline.com/2026/12/jennifer-aniston-wraps-olivia-wilde-naughty-1237255325",
+      "title": "Jennifer Aniston Wraps Olivia Wilde\u2019s \u2018Naughty\u2019, Teases \u201cWild & Wacky Christmas Ride\u201d"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801",
+      "title": "\u2018Young Sheldon\u2019 Workers Are \u2018Driving Ubers\u2019 and \u2018Losing Their Insurance\u2019 Because of Hollywood\u2019s Production Exodus, Says Annie Potts: \u2018It\u2019s Just Got to Change\u2019"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784",
+      "title": "\u2018Real Housewives of Beverly Hills\u2019 Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: \u2018It\u2019s a Miracle I Survived\u2019"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "television",
+      "url": "deadline.com/2026/12/bbc-breakfast-tina-daheley-naga-munchetty-replacement-1237255558",
+      "title": "\u2018BBC Breakfast\u2019 Announces Tina Daheley As Naga Munchetty\u2019s Successor"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "software_cs",
+      "url": "thenewstack.io/ory-ai-agent-permissions",
+      "title": "Developers hand agents a human\u2019s credentials. Then the logs say the human did it."
+    },
+    {
+      "date": "2026-12-21",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "software_cs",
+      "url": "thenewstack.io/1password-agents-standing-access",
+      "title": "Your AI agent finished the job. Why does it still have access?"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
+      "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/21/scotts-miracle-gro-underperformed-in-2026-jpmorgan-says-its-a-buy.html",
+      "title": "JPMorgan upgrades this lawn stock on cheap valuation and hefty dividend yield"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/21/dollar-store-upgraded-as-consumers-trade-down-with-budgets-tightening.html",
+      "title": "Dollar store upgraded as wealthy consumers trade down with budgets tightening"
+    },
+    {
+      "date": "2026-12-21",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/c35y19vlx8vpo",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents"
     }
   ]
 }
