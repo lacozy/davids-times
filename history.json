@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "items": [
-    {
-      "date": "2026-12-11",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cm782y0v445do",
-      "title": "Car bomb kills Ukrainian general in centre of Kyiv"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/openai-anthropic-housing-investment-san-francisco",
-      "title": "OpenAI, Anthropic announce $240 million S.F. housing fund"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cw1mdyp0z55po",
-      "title": "Gadi Eisenkot is Israel's new PM \u2013 how could it change the country?"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/11/asia/punch-the-monkey-dies-intl",
-      "title": "Punch the lonely monkey, who captured hearts around the world, has died"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/11/markets/stocks-selloff-asia-ai-fears",
-      "title": "Tech sell-off spreads worldwide as higher interest rates threaten AI boom"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "san_francisco",
-      "url": "sfist.com/2026/12/10/winter-walk-returns-to-union-square-with-european-style-holiday-market",
-      "title": "Winter Walk Returns to Union Square With European-Style Holiday Market"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/11/stewarding-san-franciscos-urban-forest-with-21st-century-tools",
-      "title": "Stewarding San Francisco\u2019s Urban Forest With 21st-Century Tools"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/a-bikers-best-friend",
-      "title": "A biker\u2019s best friend"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/i-hope-crystal-dynamics-just-revealed-lord-of-the-rings-legolas-captures-how-deeply-embarrassing-legolas-is-rather-than-just-reskinning-lara-croft",
-      "title": "I hope Crystal Dynamics' just-revealed Lord of the Rings: Legolas captures how deeply embarrassing Legolas is, rather than just reskinning Lara Croft"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "gaming",
-      "url": "videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots",
-      "title": "Activision confirms The Simpsons: Hit & Run remake developer and shares before-and-after screenshots"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "gaming",
-      "url": "gematsu.com/2026/12/resident-evil-veronica-launches-in-fall-2027",
-      "title": "Resident Evil: Veronica launches in fall 2027"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "gaming",
-      "url": "videogameschronicle.com/news/fromsoftware-reveals-its-next-game-armored-core-prisoners-vigil",
-      "title": "FromSoftware reveals its next game, Armored Core: Prisoner\u2019s Vigil"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "movies",
-      "url": "variety.com/2026/film/global/consumidor-final-wild-tales-diego-peretti-joaquin-furriel-1236972291",
-      "title": "\u2018The Opportunist,\u2019 a Mordant Argentinean \u2018Wild Tales\u2019-Style Thriller, Swooped on by Film Factory"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "movies",
-      "url": "variety.com/2026/film/global/sundance-serra-cercamon-1236971388",
-      "title": "Sundance-Bound \u2018Serra\u2019 Boarded by Cercamon (EXCLUSIVE)"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "movies",
-      "url": "hollywoodreporter.com/movies/movie-news/europe-animation-wants-streaming-quotas-for-cartoons-1236774728",
-      "title": "Europe\u2019s Animation Producers Call for Streaming Quotas for Cartoons, Kids\u2019 Content"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "television",
-      "url": "hollywoodreporter.com/tv/tv-news/david-letterman-conan-obrien-joke-tonight-show-nbc-100-1236774589",
-      "title": "David Letterman, Conan O\u2019Brien Joke About \u2018Tonight Show\u2019 Pasts at \u2018NBC100\u2019 Live Celebration"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "television",
-      "url": "deadline.com/2026/12/family-ties-cast-reunion-nbc100-special-1237247593",
-      "title": "\u2018Family Ties\u2019 Cast Reunites Onstage During \u2018NBC100\u2019 Special: \u201cThank You For Bringing Us All Back Together\u201d"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/justin-timberlake-britney-spears-cheating-memoir-documentary-1236969621",
-      "title": "Justin Timberlake Says He Was \u2018Stunted\u2019 by Britney Spears\u2019 Cheating and Disputes Claims From Her Memoir: \u2018Just Not the Way It Happened\u2019"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "software_cs",
-      "url": "thenewstack.io/anjan-kundavaram-fivetran-interview",
-      "title": "Why Fivetran thinks your AI agents need a dictionary"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "software_cs",
-      "url": "thenewstack.io/cloudflare-artifacts-git-repos",
-      "title": "Cloudflare now creates 500,000 Git repositories a day \u2014 and AI agents are driving the surge"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "software_cs",
-      "url": "arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries",
-      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/11/airbnb-jpmorgan-upgrade-2027.html",
-      "title": "Airbnb is having a strong 2026. Why JPMorgan sees more gains in the new year"
-    },
-    {
-      "date": "2026-12-11",
-      "section": "markets",
-      "url": "bbc.co.uk/news/articles/c34gnyrvexzpo",
-      "title": "UK economy stalls in October but overall growth robust"
-    },
     {
       "date": "2026-12-12",
       "section": "top_news",
@@ -1650,6 +1500,156 @@
       "section": "markets",
       "url": "bbc.co.uk/news/articles/c35y19vlx8vpo",
       "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/ck5yy3p0py7qo",
+      "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/21/california-sues-draftkings-ramping-up-crackdown-on-alleged-illegal-sports-betting",
+      "title": "California Sues DraftKings, Ramping Up Crackdown on Alleged Illegal Sports Betting"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cm5yy961lk41o",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/22/us/ice-arrest-seattle-jet-bridge-woman-released",
+      "title": "Woman whose chaotic ICE arrest on a Seattle airport jet bridge was captured on video has been released"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/22/sport/track-and-field-content-creators",
+      "title": "Why track and field\u2019s biggest stars are becoming content creators"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/21/san-franciscos-fort-point-and-presidios-coastal-roads-to-close-for-king-tides",
+      "title": "San Francisco\u2019s Fort Point and Presidio\u2019s Coastal Roads to Close for King Tides"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/fairies-welcome",
+      "title": "Fairies welcome"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/data-centers-electricity-rates-san-francisco",
+      "title": "S.F. extended its data-center moratorium. Don\u2019t count on lower electricity bills."
+    },
+    {
+      "date": "2026-12-22",
+      "section": "gaming",
+      "url": "pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases",
+      "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "gaming",
+      "url": "rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson",
+      "title": "Bond romp 007 First Light is getting a sequel, with IO promising a \"creative approach\" and yet more gadgets but presumably no Robert Pattinson"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "gaming",
+      "url": "eurogamer.net/playstation-germany-x-post-deleted-christmas-tree-disc-memories",
+      "title": "PlayStation dunked on after asking players which games they remember unwrapping at Christmas, apparently forgetting it's ending production of discs"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "gaming",
+      "url": "ign.com/articles/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes-says-he-wanted-to-teach-him-a-lesson-for-being-anti-ai",
+      "title": "Person Who Used ChatGPT to Clone Indie Dev's Game in 20 Minutes Says He Wanted to Teach Him a Lesson for Being anti-AI"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "movies",
+      "url": "variety.com/2026/film/global/gillian-anderson-london-critics-circle-1236982466",
+      "title": "Gillian Anderson to Be Honored by London Critics\u2019 Circle"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "movies",
+      "url": "variety.com/2026/film/global/vue-bid-box-office-surges-1236982402",
+      "title": "European Movie Theater Chain Vue Considers $1.92 Billion Bid as Box Office Surges"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "movies",
+      "url": "hollywoodreporter.com/movies/movie-news/peter-sorel-still-photographer-movie-sets-1236781647",
+      "title": "Peter Sorel, Famed Still Photographer for Motion Pictures, Dies at 88"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "television",
+      "url": "deadline.com/2026/12/richard-portnow-dead-the-sopranos-actor-1237256196",
+      "title": "Richard Portnow Dies: \u2018The Sopranos\u2019 Actor Was 79"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/taapsee-pannu-sakshi-tanwar-prime-video-cop-drama-baawri-1236981181",
+      "title": "Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama \u2018Baawri\u2019 (EXCLUSIVE)"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083",
+      "title": "Gene Jankowski, Former CBS Broadcast Group President Who Championed Hits Like \u2018Dallas,\u2019 Dies at 92"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "software_cs",
+      "url": "thenewstack.io/anthropic-opus-sonnet-5-6",
+      "title": "Anthropic\u2019s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "software_cs",
+      "url": "thenewstack.io/openrouter-canary-tokens-zdr",
+      "title": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks."
+    },
+    {
+      "date": "2026-12-22",
+      "section": "software_cs",
+      "url": "spectrum.ieee.org/career",
+      "title": "IEEE Virtual Career Fair Connected 11,000 Engineers With Jobs"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "title": "Tuesday's big stock stories: What\u2019s likely to move the market in the next trading session"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "title": "Christmas tree indicator points to cautious consumer spending"
+    },
+    {
+      "date": "2026-12-22",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/cjlyy6wxwpkxo",
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data"
     }
   ]
 }
