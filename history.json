@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "items": [
-    {
-      "date": "2026-12-13",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/12/politics/louisiana-house-runoffs",
-      "title": "Republicans will win two Louisiana House seats, CNN projects, delivering rare victory for GOP\u2019s redistricting efforts"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/11/3-bodies-found-inside-south-bay-home-police-still-investigating",
-      "title": "3 Bodies Found Inside South Bay Home, Police Still Investigating"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/c6eq4ee2e997o",
-      "title": "Escaped tiger recaptured alive in India after a week on loose"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/13/world/pope-leo-names-cardinals-intl",
-      "title": "Pope Leo names his first batch of cardinals, including Archbishop of New York"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/c64gnyz3ryepo",
-      "title": "Buckingham Palace issued warning over Andrew bankers\u2019 North Korea links"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/13/drivers-sue-uber-saying-its-overcharging-them-for-insurance",
-      "title": "Drivers Sue Uber, Saying It\u2019s Overcharging Them for Insurance"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/human-path",
-      "title": "Human path"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/supervisors-rally-in-support-of-sour-cherry-comics",
-      "title": "S.F. supervisors rally to support Sour Cherry comics after vandalism"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
-      "title": "Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people \"are kind of facing these problems right now\""
-    },
-    {
-      "date": "2026-12-13",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/we-take-human-rights-seriously-insist-microsoft-after-big-walk-devs-call-on-people-to-cancel-your-game-pass-over-israel-war-links-during-game-awards-speech",
-      "title": "\"We take human rights seriously,\" insist Microsoft, after Big Walk devs call on people to \"cancel your Game Pass\" over Israel war links during Game Awards speech"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "gaming",
-      "url": "eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
-      "title": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "gaming",
-      "url": "videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one",
-      "title": "Star Wars Knights of the Old Republic Remake trailer confirms Xbox and Switch 2 versions as well as PS5"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "movies",
-      "url": "variety.com/2026/film/news/quentin-tarantino-real-men-hollywood-1236973250",
-      "title": "Quentin Tarantino Says It\u2019s Hard to Find \u2018Real Men\u2019 in Hollywood Today: \u2018I Could Throw Rocks All Day\u2019 And Not Get One"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "movies",
-      "url": "variety.com/2026/film/festivals/amelie-star-audrey-tautou-animated-feature-china-1236973362",
-      "title": "\u2018Amelie\u2019 Star Audrey Tautou Writing Animated Feature, Eyes Chinese Collaborators"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "movies",
-      "url": "deadline.com/2026/12/you-deserve-each-other-author-not-true-adaptation-1237248990",
-      "title": "\u2018You Deserve Each Other\u2019 Author Says Rom-Com Is \u201cNot A True Adaptation\u201d: \u201cAlmost Everything Of Mine Was Erased\u201d"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/mick-jagger-virgin-mary-mother-snl-christmas-sketch-1236973313",
-      "title": "Mick Jagger Dons Drag in Shock \u2018SNL\u2019 Cameo as the Virgin Mary\u2019s Mother"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/robert-de-niro-snl-bash-trupm-destroying-this-country-1236973308",
-      "title": "\u2018SNL\u2019 Host Robert De Niro Bashes Trump: \u2018Trump Is Destroying This Country!\u2019"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "television",
-      "url": "deadline.com/2026/12/jamie-newton-dies-survivor-guatemala-1237249004",
-      "title": "Jamie Newton Dies: \u2018Survivor: Guatemala\u2019 Contestant Was 45"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "software_cs",
-      "url": "thenewstack.io/ai-straining-cloud-infrastructure",
-      "title": "\u201cSupply will always trail demand\u201d: 11 leaders on AI\u2019s pressure on cloud infrastructure"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "software_cs",
-      "url": "thenewstack.io/astra-ignores-stop-warnings",
-      "title": "OpenAI\u2019s new coding agent is nearly 70% more likely to ignore warnings in tests"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "software_cs",
-      "url": "theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
-      "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party",
-      "title": "Brooklyn\u2019s Pioneer Works says it\u2019s \u2018deeply sorry\u2019 for hosting Palantir party"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-      "title": "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "markets",
-      "url": "bbc.co.uk/news/articles/c6x29kex5ly4o",
-      "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?"
-    },
-    {
-      "date": "2026-12-13",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-      "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb"
-    },
     {
       "date": "2026-12-14",
       "section": "top_news",
@@ -1644,6 +1494,156 @@
       "section": "markets",
       "url": "bbc.co.uk/news/articles/c6p33w0xkvw1o",
       "title": "Pet owners given more information on vet costs as reforms kick in"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/24/business/megaspeed-criminal-charges-singapore-intl",
+      "title": "Former Nvidia customer Megaspeed to face criminal charges in Singapore"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/lucid-dreams-are-a-silicon-valley-fixation-dream-experts-have-qualms",
+      "title": "Lucid dreams are a Silicon Valley fixation. Experts have qualms."
+    },
+    {
+      "date": "2026-12-24",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cwr55m6j35r9o",
+      "title": "US and China agree to extend trade truce by six months"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cmvggevxrdzno",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/24/science/spacewalk-iss-cooling-loop-repair",
+      "title": "Astronauts step out for a Christmas Eve spacewalk days after critical ISS system failure"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/22/el-nino-fueled-storms-could-cause-major-flooding-in-california-around-new-years-eve",
+      "title": "El Ni\u00f1o-Fueled Storms Could Cause Major Flooding in California Around New Year\u2019s Eve"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/ice-license-plate-readers-delivery-drivers-bay-area",
+      "title": "DoorDash, Uber, Amazon: ICE\u2019s latest targets are Bay Area delivery drivers"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/23/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors",
+      "title": "Waymo to Fight $2.5 Million Fine for Allegedly Transporting Unaccompanied Minors"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "gaming",
+      "url": "pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good",
+      "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "gaming",
+      "url": "pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items",
+      "title": "Valve is terrorising its own MOBA with game-breaking items"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "gaming",
+      "url": "ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
+      "title": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "gaming",
+      "url": "ign.com/articles/im-trying-to-get-into-the-mind-of-those-guys-jonathan-majors-reacts-to-kang-the-conquerors-fate-in-avengers-doomsday",
+      "title": "'I'm Trying to Get Into the Mind of Those Guys' \u2014 Jonathan Majors Reacts to Kang the Conqueror's Fate in Avengers: Doomsday"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "movies",
+      "url": "variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721",
+      "title": "Matthew Mercer on \u2018Critical Role\u2019 Live-Action Movie Script, Unique \u2018Warframe\u2019 Role and What Disney IP He Wants in \u2018Kingdom Hearts 4\u2019"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "movies",
+      "url": "variety.com/2026/film/news/hillary-clinton-home-alone-forgot-chelsea-1236984127",
+      "title": "Hillary Clinton Had Her Own \u2018Home Alone\u2019 Moment When She and Bill \u2018Forgot\u2019 Chelsea in Moscow: \u2018We Were Saying Goodbye\u2019 and \u2018Left Her\u2019 at the Kremlin"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "movies",
+      "url": "deadline.com/2026/12/skydance-ceos-say-more-change-ahead-at-company-thank-staffers-in-year-end-letter-1237257534",
+      "title": "Skydance CEOs Say \u201cMore Change Ahead\u201d At Company, Thank Staffers In Year-End Letter"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "television",
+      "url": "tvline.com/2356002/3-body-problem-season-2-release-date-netflix-vox-machina-season-5-prime-video",
+      "title": "Save The Dates: 3 Body Problem Season 2, The Legend Of Vox Machina's Final Run, And More"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "television",
+      "url": "hollywoodreporter.com/tv/tv-news/watch-jake-paul-doumbe-dazn-ppv-boxing-dec-24-fight-streams-1236783399",
+      "title": "Jake Paul vs. C\u00e9dric Doumb\u00e9 Livestream: Where to Watch the Christmas Eve Boxing Match Online"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/frisco-king-ratings-paramount-plus-1236984096",
+      "title": "\u2018Frisco King\u2019 Scores No. 4 Biggest Paramount+ Launch Ever With 4.8 Million Viewers in Three Days (EXCLUSIVE)"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "software_cs",
+      "url": "thenewstack.io/rust-beats-cuda-gpus",
+      "title": "Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs \u2014 but there\u2019s a catch"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "software_cs",
+      "url": "spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+      "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "software_cs",
+      "url": "thenewstack.io/metr-anthropic-agent-monitoring",
+      "title": "Anthropic\u2019s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/23/why-the-sp-500-and-nvidia-could-be-headed-for-new-lows.html",
+      "title": "Why the S&P 500 and Nvidia could be headed for new lows"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/crpddvjpyx50o",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in \u00a330bn takeover"
+    },
+    {
+      "date": "2026-12-24",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
+      "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows"
     }
   ]
 }
