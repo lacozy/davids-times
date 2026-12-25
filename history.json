@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "items": [
-    {
-      "date": "2026-12-14",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/14/middleeast/eisenkot-establishes-commission-october-7-intl",
-      "title": "Israel\u2019s new government establishes inquiry into October 7 failures after three years of Netanyahu refusal"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/san-francisco-what-residents-can-no-longer-afford",
-      "title": "San Francisco is damn expensive. Here\u2019s what residents are giving up."
-    },
-    {
-      "date": "2026-12-14",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/14/politics/trump-g20-florida-resort",
-      "title": "Rooms for $400-$900 at Trump\u2019s luxury resort? That\u2019s what some world leaders are getting at the G20"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/c3grek95n90xo",
-      "title": "Woman raped by strangers after husband drugged her tells BBC it could happen to anyone"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cwj3kdx61ln8o",
-      "title": "Canada's former Prime Minister Paul Martin dies aged 88"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/bear-down",
-      "title": "Bear down"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/14/worried-about-crowds-in-tahoe-mammoth-wants-you-to-fly-there",
-      "title": "Worried About Crowds in Tahoe? Mammoth Wants You to Fly There"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "san_francisco",
-      "url": "sfstandard.com/2026/12/13/49ers-clinch-nfc-west-beat-rams-27-12",
-      "title": "From superteam to steamrolled: How the 49ers flattened the Rams and took the NFC West"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/eve-online-data-breach-exposes-account-info-devs-fenris-creations-urge-players-to-turn-on-two-factor-authentication-and-watch-out-for-phishing",
-      "title": "EVE Online data breach exposes account info, devs Fenris Creations urge players to turn on two-factor authentication and watch out for phishing"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "gaming",
-      "url": "videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title",
-      "title": "Xbox says players are being \u2018incorrectly suspended\u2019 after earning GTA 6 achievement with swearing in its title"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "gaming",
-      "url": "eurogamer.net/halo-campaign-firefight-update-release-date",
-      "title": "Halo: Campaign Evolved gets Firefight mode tomorrow, but it feels a bit overshadowed by Halo Studios' grim recent history"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "gaming",
-      "url": "videogameschronicle.com/news/sega-is-asking-fans-to-vote-for-its-10-selected-titles-for-2027-to-decide-which-classic-ips-get-new-merch-and-events",
-      "title": "Sega is asking fans to vote for its 10 \u2018Selected Titles\u2019 for 2027, to decide which classic IPs get new merch and events"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "movies",
-      "url": "deadline.com/2026/12/indie-film-box-office-the-debut-best-limited-opening-2026-1237249119",
-      "title": "Jesse Eisenberg\u2019s \u2018The Debut\u2019 Bows To Best Limited Opening Of 2026 \u2014 Specialty Box Office"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "movies",
-      "url": "variety.com/2026/digital/global/hbo-max-ai-generated-movies-turkey-1236973675",
-      "title": "HBO Max Picks Up Three AI-Generated Films From Turkish Pioneering Studio Spongeworthy (EXCLUSIVE)"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "movies",
-      "url": "hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843",
-      "title": "Theaters Brace for Dunesday Box Office Chaos: \u201cWe\u2019ve Never Seen Anything Like This\u201d"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "television",
-      "url": "hollywoodreporter.com/tv/tv-news/bruce-campbell-dead-tributes-reactions-1236775681",
-      "title": "Bruce Campbell, William Shatner, Rob Lowe and More Remember Lee Majors: \u201cThe Man Earned His Stripes\u201d"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "television",
-      "url": "deadline.com/2026/12/capturing-bigfoot-film-getting-uk-release-with-sky-1237249390",
-      "title": "\u2018Capturing Bigfoot\u2019 Film Getting UK Release With Sky"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "television",
-      "url": "tvline.com/2342136/animated-tv-shows-like-spider-verse",
-      "title": "5 Animated TV Shows To Watch If You Like The Spider-Verse"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "software_cs",
-      "url": "theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
-      "title": "Consultant replaced flying toasters screensaver with flying password humiliation"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "software_cs",
-      "url": "thenewstack.io/natural-language-browser-testing",
-      "title": "I\u2019m running browser tests from my terminal in natural language"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
-      "title": "Claude users\u2019 biggest request is AI safety"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/14/anthropic-stock-analyst-ratings-price-targets.html",
-      "title": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "markets",
-      "url": "bbc.co.uk/news/articles/c63rgez27zp9o",
-      "title": "AJ Bell latest firm hit by suspected cyber attack"
-    },
-    {
-      "date": "2026-12-14",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/13/celestica-cash-flow-receivables.html",
-      "title": "A surprising boost: How receivables factoring helped turn Celestica\u2019s cash flow positive"
-    },
     {
       "date": "2026-12-15",
       "section": "top_news",
@@ -1644,6 +1494,144 @@
       "section": "markets",
       "url": "cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
       "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl",
+      "title": "Pope Leo\u2019s Christmas message: \u2018Wake-up call\u2019 needed on AI"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "san_francisco",
+      "url": "sfstandard.com/2026/12/24/san-francisco-weather-flooding-rain-king-tides-christmas-eve",
+      "title": "Live blog: City braces for rain, king tides on Christmas Eve"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/c6dj1vp210eeo",
+      "title": "Harry Potter fans and critics give their verdicts on new TV show"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl",
+      "title": "Finland says it shot down a Russian cruise missile that violated its airspace"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/c6rrg41ljqe8o",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/olivia-kim-quinn-obituary",
+      "title": "Friends, family remember Olivia Kim Quinn beyond dashcam video"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/merry-christmas-from-richmond-district-seniors-to-you",
+      "title": "Merry Christmas from Richmond District seniors to you"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/24/the-bay-area-gardens-that-are-extra-magical-in-winter-and-how-to-visit",
+      "title": "The Bay Area Gardens That Are Extra Magical in Winter \u2014 and How to Visit"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "gaming",
+      "url": "pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16",
+      "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is\u2026 the Razer Blade 16"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "gaming",
+      "url": "pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says",
+      "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "movies",
+      "url": "hollywoodreporter.com/movies/movie-features/quentin-tarantino-cliff-booth-novel-movie-biggest-mystery-1236781589",
+      "title": "The \u2018Cliff Booth\u2019 Novel Explains the Movie\u2019s Biggest Mystery"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "movies",
+      "url": "hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705",
+      "title": "\u2018Jumanji: Open World\u2019 to Lead New Christmas Box Office Options as \u2018Doomsday\u2019 Eyes Repeat Win"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "movies",
+      "url": "deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246",
+      "title": "\u2018Artificial\u2019 Gets Real In Buzzy Limited Opening \u2013 Specialty Preview"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876",
+      "title": "\u2018Bridgerton\u2019 Season 5 First Look: Francesca and Michaela\u2019s Love Story Gets May Release Date, All Episodes Dropping at Once"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135",
+      "title": "Peacock\u2019s \u2018The Traitors\u2019 Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "television",
+      "url": "tvline.com/2356344/xo-kitty-canceled-netflix-man-on-fire-not-returning",
+      "title": "Netflix Officially Cancels XO, Kitty After 3 Seasons \u2014 Which Other Series Isn't Returning?"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "software_cs",
+      "url": "thenewstack.io/letta-frontiermemory-kimi-benchmark",
+      "title": "Claude boosted an open-weight AI agent\u2019s success rate from 6.7% to 77.8% \u2014 without retraining it"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+      "title": "In defense of OpenAI\u2019s anti-capitalist poet AI agents"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "software_cs",
+      "url": "thenewstack.io/fermion-neutrino-2-local",
+      "title": "A startup shrank a 26B reasoning model to 4.8GB \u2014 it now runs on a MacBook Air"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "software_cs",
+      "url": "spectrum.ieee.org/wheeled-humanoid-robot",
+      "title": "Humanoid Robots Take a Step Back From Legs"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
+      "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/24/williams-sonoma-stock-dividends-buybacks.html",
+      "title": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it"
+    },
+    {
+      "date": "2026-12-25",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+      "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann"
     }
   ]
 }
