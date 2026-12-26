@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "items": [
-    {
-      "date": "2026-12-15",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cjlyd4pxkg47o",
-      "title": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/14/san-francisco-educators-demand-name-of-cbp-officer-who-killed-lowell-teacher",
-      "title": "San Francisco Educators Demand Answers in Fatal Shooting of Lowell Teacher"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cmz9dzz9jzzyo",
-      "title": "Billionaire Warren Buffett leaves millions for longtime employees"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/15/world/russia-ukraine-prisoner-swap-intl",
-      "title": "Russia and Ukraine to conduct the biggest prisoner swap of the war"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/15/us/jfk-airport-plane-collision-hnk",
-      "title": "Tails of two planes collide at JFK airport, officials say"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "san_francisco",
-      "url": "sfstandard.com/2026/12/14/cbp-agent-identified-who-fatally-shot-olivia-kim-quinn",
-      "title": "CBP agent who fatally shot Lowell High School educator identified"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/san-francisco-homeless-fund-proposal-proposition-c",
-      "title": "Mayor Lurie wants voters to rejigger homeless spending mandates"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/14/drivers-are-targeted-as-bay-area-immigration-arrests-surge",
-      "title": "Drivers Are Targeted as Bay Area Immigration Arrests Surge"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "gaming",
-      "url": "videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game",
-      "title": "Larian sets Divinity gameplay reveal, says it \u2018makes Baldur\u2019s Gate 3 look like a linear game\u2019"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "gaming",
-      "url": "videogameschronicle.com/features/wuthering-waves-4-0-adds-mechs-underwater-worlds-and-a-year-long-story",
-      "title": "Wuthering Waves 4.0 adds mechs, underwater worlds and a year-long story"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/were-not-saying-our-games-are-hollywood-games-witcher-4-devs-cd-projekt-say-their-celeb-casting-tends-to-be-about-doing-larger-than-life-characters-justice",
-      "title": "\"We're not saying our games are Hollywood games\": Witcher 4 devs CD Projekt say their celeb casting tends to be about doing \"larger-than-life\" characters justice"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "gaming",
-      "url": "eurogamer.net/geralt-of-rivia-the-witcher-4-not-playable",
-      "title": "Geralt may be back in The Witcher 4, but that doesn't mean you're going to be able to play as him"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "movies",
-      "url": "hollywoodreporter.com/movies/movie-news/gore-verbinski-to-direct-the-saint-reboot-paramount-1236776130",
-      "title": "Gore Verbinski to Direct \u2018The Saint\u2019 Reboot at Paramount"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "movies",
-      "url": "variety.com/2026/film/global/quirino-awards-animation-quirino-industria-tenerife-1236973725",
-      "title": "Tenerife\u2019s Animation Quirino Awards Launch Quirino Industria, Bringing Business and Professional Activities Under One Roof"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "movies",
-      "url": "deadline.com/2026/12/independent-talent-group-results-sienna-equity-deal-year-1237249478",
-      "title": "Independent Talent Group Adds Several Agents & Ups Revenue 15% In Year Of Sienna Private Equity Deal"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "television",
-      "url": "hollywoodreporter.com/tv/tv-news/crystal-lake-renewed-season-2-peacock-1236776358",
-      "title": "\u2018Crystal Lake\u2019 Renewed for Second Season at Peacock"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "television",
-      "url": "hollywoodreporter.com/tv/tv-news/line-of-duty-final-season-7-ending-vicky-mcclure-bbc-show-1236777052",
-      "title": "\u2018Line of Duty\u2019 to End With Season 7"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/lakers-los-angeles-spectrum-sportsnet-tv-rights-1236974690",
-      "title": "Los Angeles Lakers Local TV Rights May Come Up for Bid as Spectrum SportsNet Prepares to Shut Down"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "software_cs",
-      "url": "spectrum.ieee.org/tryengineering-at-20",
-      "title": "IEEE TryEngineering At 20 Continues to Inspire Future Engineers"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "software_cs",
-      "url": "thenewstack.io/opencode-persistent-javascript-repl",
-      "title": "OpenCode wants to stop AI coding agents from rewriting the same code over and over"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "software_cs",
-      "url": "theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490",
-      "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "software_cs",
-      "url": "arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered",
-      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "markets",
-      "url": "bbc.co.uk/news/articles/crq5vn2nw4jyo",
-      "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "markets",
-      "url": "bbc.co.uk/news/articles/c65y150d1n3go",
-      "title": "Pay growth fails to outstrip price rises for first time in more than three years"
-    },
-    {
-      "date": "2026-12-15",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-      "title": "China's economy shows continued weakness in November as key economic indicators disappoint"
-    },
     {
       "date": "2026-12-16",
       "section": "top_news",
@@ -1632,6 +1482,132 @@
       "section": "markets",
       "url": "cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
       "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/25/europe/russia-ukraine-attacks-ceasefire-ends-intl-hnk",
+      "title": "Russian strikes leave large swathes of Kyiv without water and power as Christmas truce ends"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "san_francisco",
+      "url": "sfstandard.com/2026/12/25/san-francisco-california-politics-quiz-2026",
+      "title": "17 questions, 1 wild year: Take our 2026 San Francisco politics IQ test"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cm700e9dg8xwo",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/26/us/visa-executive-working-at-fifa-world-cup-hotel-jewelry",
+      "title": "Visa executive working at FIFA World Cup says hotel won\u2019t pay for losing $100,000 in jewelry"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cwy88y54lv9jo",
+      "title": "Japan's defence minister admits failures over soldier's death"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/a-dog-walkers-pack",
+      "title": "A dog walkers pack"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/these-latin-holiday-drinks-feel-like-love-and-family-at-christmas-time",
+      "title": "These Latin holiday drinks feel like love and family at Christmas time"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "san_francisco",
+      "url": "sfstandard.com/2026/12/25/49ers-vs-chiefs-predictions-week-16",
+      "title": "49ers vs. Chiefs: The Standard\u2019s 5 fast predictions"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "movies",
+      "url": "variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527",
+      "title": "Shah Rukh Khan\u2019s \u2018King\u2019 to Lose Sequence Following Legal Notice, Runtime Also Reduced as Indian Politician Attacks Film"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "movies",
+      "url": "variety.com/2026/tv/news/rick-du-brow-dead-tv-columnist-upi-la-times-herald-examiner-1236984437",
+      "title": "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "movies",
+      "url": "deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667",
+      "title": "Ted Grossman Dies: Stuntman, Actor In \u2018Jaws,\u2019 Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "television",
+      "url": "deadline.com/2026/12/jeff-headlee-dead-mountain-monsters-1237258611",
+      "title": "Jeff Headlee Dies: \u2018Mountain Monsters\u2019 Cast Member Was 69"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/savannah-guthrie-nancy-christmas-eve-message-hole-hearts-1236984473",
+      "title": "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: \u2018A Hole in Our Hearts That Will Never Be Filled\u2019"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "television",
+      "url": "tvline.com/2353184/tobey-maguire-star-90s-sitcom-that-nobody-talks-about",
+      "title": "Tobey Maguire Starred In A '90s Sitcom That Nobody Talks About"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "software_cs",
+      "url": "thenewstack.io/claude-opus-5-6-tested",
+      "title": "Claude Opus 5.6 vs. Opus 5.5: Anthropic said it\u2019s substantially better, so we tested it"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "software_cs",
+      "url": "thenewstack.io/ruby-ai-agent-debugger",
+      "title": "An AI coding agent was asked to debug a failing Ruby test \u2014 it debugged the wrong program instead"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "software_cs",
+      "url": "spectrum.ieee.org/ieee-150-years-telephone",
+      "title": "IEEE Commemorates 150 Years of the Telephone"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "title": "2026 was the year AI pace-quitting became a thing"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/24/michael-burry-buys-broadcom-says-it-is-natural-winner-as-nvidias-reign-fades.html",
+      "title": "Michael Burry buys Broadcom, says it is \u2018natural winner as Nvidia\u2019s reign fades\u2019"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/24/this-beauty-giant-is-back-on-the-best-stocks-list-josh-brown-breaks-it-down.html",
+      "title": "This beauty giant is back on the 'Best Stocks' list. Josh Brown breaks it down"
+    },
+    {
+      "date": "2026-12-26",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/c5n442ll0mgmo",
+      "title": "Giant airship company goes into administration"
     }
   ]
 }
