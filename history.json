@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "items": [
-    {
-      "date": "2026-12-16",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/16/asia/china-xi-trump-ai-chips-intl",
-      "title": "Trump told Xi he was \u2018willing to export\u2019 more chips to China, Beijing\u2019s foreign ministry says"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/olivia-kim-quinn-2023-road-rage-investigation",
-      "title": "Does Olivia Kim Quinn\u2019s 2023 road rage matter legally? Attorneys say no, mostly."
-    },
-    {
-      "date": "2026-12-16",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cqkgr5yeze9po",
-      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/16/business/states-sue-ai-companies",
-      "title": "States sue AI companies to block \u2018out-of-control\u2019 models"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/c3rrgyz9gj4qo",
-      "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "san_francisco",
-      "url": "sfist.com/2026/12/15/dash-cam-video-from-inside-sf-teachers-car-captures-entire-road-rage-incident-and-rageful-screams",
-      "title": "Dash Cam Video From Inside SF Teacher's Car Captures Entire Road-Rage Incident, and Rageful Screams"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/16/nvidia-and-ramageddon-why-gamers-are-beefing-with-ai",
-      "title": "Nvidia and RAMageddon: Why Gamers Are Beefing With AI"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/uc-law-noise-complaints-go-ignored",
-      "title": "\u2018It\u2019s ruined my life\u2019: UC Law noise complaints go ignored by city, state and university"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "gaming",
-      "url": "eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
-      "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode",
-      "title": "Following a big 1.0 launch, Grinding Gear are tweaking Path of Exile 2's flawed Shadow and Duelist classes and rebalancing the oddball Conqueror's League strategy mode"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "gaming",
-      "url": "videogameschronicle.com/news/saros-actor-rahul-kohli-says-discrimination-makes-him-not-want-to-star-in-any-more-games-i-dont-like-the-community",
-      "title": "Saros actor Rahul Kohli says discrimination makes him not want to star in any more games: \u2018I don\u2019t like the community\u2019"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "gaming",
-      "url": "videogameschronicle.com/news/nintendo-is-reportedly-toughening-its-switch-eshop-guidelines-to-prevent-slop-and-clone-games",
-      "title": "Nintendo is reportedly toughening its Switch eShop guidelines to prevent \u2018slop\u2019 and clone games"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "movies",
-      "url": "hollywoodreporter.com/movies/movie-news/rotterdam-2027-iffr-liminal-diy-film-barcelona-first-look-1236777048",
-      "title": "\u2018Liminal\u2019 Is an Atmospheric DIY Film Shot Guerrilla-Style in Barcelona (Exclusive Rotterdam First Look)"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "movies",
-      "url": "variety.com/2026/film/global/gus-van-sant-berlinale-honorary-golden-bear-1236975696",
-      "title": "Gus Van Sant to Receive Berlinale\u2019s Honorary Golden Bear"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "movies",
-      "url": "deadline.com/2026/12/hungary-nfi-chief-film-incentive-dune-part-three-hub-1237251961",
-      "title": "\u2018Dune: Part Three\u2019 Filming Hub Hungary Names New Film Institute Chief After $184M Incentive Boost"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/timothy-busfield-sex-abuse-case-refiled-1236976160",
-      "title": "Timothy Busfield Faces Renewed Charges in Child Sex Abuse Case"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/the-pitt-shawn-hatosy-elisabeth-moss-the-break-in-peacock-1236975603",
-      "title": "\u2018The Pitt\u2019 Star Shawn Hatosy Joins Elisabeth Moss in \u2018The Break-In\u2019 Limited Series at Peacock"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "television",
-      "url": "hollywoodreporter.com/tv/tv-news/swat-exiles-season-2-starz-1236777206",
-      "title": "\u2018SWAT Exiles\u2019 Season 2 a Go at Starz"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "software_cs",
-      "url": "thenewstack.io/nvidia-nemotron-decision-model",
-      "title": "Nvidia\u2019s new Nemotron decision model gives AI agents two modes to choose from"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "software_cs",
-      "url": "thenewstack.io/ai-agents-rust-migration",
-      "title": "AI rewrote legacy code and passed 4,339 tests \u2014 but the job wasn\u2019t done"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew",
-      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "software_cs",
-      "url": "spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-      "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/15/big-tuesday-wall-street-calls-like-nvidia.html",
-      "title": "Here are Tuesday's biggest analyst calls: Nvidia, CoreWeave, Microsoft, Oracle, Tyson Foods, Broadcom & more"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/16/hsbc-upgrades-general-motors-stock-buy.html",
-      "title": "Automobile stocks are struggling. This one is a buy, HSBC says"
-    },
-    {
-      "date": "2026-12-16",
-      "section": "markets",
-      "url": "bbc.co.uk/news/articles/ck1ewx698w3qo",
-      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs"
-    },
     {
       "date": "2026-12-17",
       "section": "top_news",
@@ -1608,6 +1458,156 @@
       "section": "markets",
       "url": "bbc.co.uk/news/articles/c5n442ll0mgmo",
       "title": "Giant airship company goes into administration"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/26/middleeast/israel-protests-eisenkot-netanyahu-intl-hnk",
+      "title": "Israeli police injured as violence again erupts at pro-Netanyahu rally"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/st-gregory-of-nyssa-episcopal-church-ai-anthropic-religion",
+      "title": "One of San Francisco\u2019s most artistic churches rethinks creation in the age of AI"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/27/africa/deadly-crowd-crush-tiakola-cameroon",
+      "title": "Several killed in crowd crush ahead of French rapper Tiakola\u2019s concert in Cameroon"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cmrllk3glgp1o",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cmn44xd9ndxzo",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/holiday-recipe-chinese-pork-dumplings",
+      "title": "Holiday recipe: Chinese pork dumplings"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/26/expected-flooding-begins-in-north-bay-as-first-storm-hits-bay-area",
+      "title": "Expected Flooding Begins in North Bay as First Storm Hits Bay Area"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "san_francisco",
+      "url": "sfist.com/2026/12/26/us-navy-warship-spotted-sailing-towards-cuba-pentagon-claims-its-for-training-events",
+      "title": "US Navy Warship Spotted Sailing Towards Cuba; Pentagon Claims It's For Training Events"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "gaming",
+      "url": "pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases",
+      "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "gaming",
+      "url": "pcgamer.com/hardware/steam-machines/i-bloody-love-my-steam-machine-no-matter-what-the-internet-says-and-i-hope-valve-sticks-to-its-guns",
+      "title": "I bloody love my Steam Machine no matter what the internet says, and I hope Valve sticks to its guns"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "gaming",
+      "url": "ign.com/articles/openai-rogue-ai-agents-marriage-child-full-report-texts",
+      "title": "OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding'"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "gaming",
+      "url": "ign.com/articles/what-to-expect-from-nintendo-in-2027",
+      "title": "What to Expect From Nintendo in 2027"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "movies",
+      "url": "variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634",
+      "title": "Jamie Dornan Had Dinner With Robert Pattinson Before \u2018Fifty Shades of Grey\u2019 Was Released and Asked Him: \u2018Why Didn\u2019t You Just Do It?\u2019"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "movies",
+      "url": "variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828",
+      "title": "Aaron Taylor-Johnson Spent 4 Hours Putting on His \u2018Werwulf\u2019 Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "movies",
+      "url": "deadline.com/lists/10-breakout-stars-2026-inde-navarrette-jafaar-jackson",
+      "title": "10 Of The Biggest Breakout Stars Of 2026"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/gundam-rg-xarx-zero-trailer-adds-cast-con-stages-stream-live-1236984719",
+      "title": "\u2018Mobile Suit Gundam RG Xarx-Zero\u2019 Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "television",
+      "url": "tvline.com/2346350/netflix-prison-drama-based-popular-book-orange-is-the-new-black-changed",
+      "title": "Netflix's Hit Prison Drama Was Based On A Popular Book, But Changed More Than Most Fans Realize"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "television",
+      "url": "deadline.com/2026/12/yellowjackets-jasmin-savoy-brown-liv-hewson-relationship-collapse-1237258934",
+      "title": "\u2018Yellowjackets\u2019 Stars Jasmin Savoy Brown & Liv Hewson On Tai & Van\u2019s Relationship \u201cCollapse,\u201d Coming Out To Molly Ringwald & Covering Up [SPOILER]\u2019s Death"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "software_cs",
+      "url": "thenewstack.io/perplexity-agents-faster-sessions",
+      "title": "Perplexity\u2019s AI agents audit its code every morning \u2014 session switching is now 37% faster"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "software_cs",
+      "url": "thenewstack.io/pi-roam-agent-multiplayer",
+      "title": "Earendil, the team behind Pi, thinks coding agents are too lonely"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
+      "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+      "title": "Buffett's children remain in control at Berkshire... for now"
+    },
+    {
+      "date": "2026-12-27",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/cvy00939y8ydo",
+      "title": "Boxing Day sales footfall down 11% year on year"
     }
   ]
 }
