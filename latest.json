@@ -1,14 +1,14 @@
 {
   "title": "The David Times",
-  "date_iso": "2026-12-28",
-  "date_display": "Monday, December 28, 2026",
+  "date_iso": "2026-12-29",
+  "date_display": "Tuesday, December 29, 2026",
   "volume": "I",
-  "issue_number": 35,
-  "pages": 32,
-  "articles": 24,
-  "filename": "2026-12-28-The-David-Times.pdf",
+  "issue_number": 36,
+  "pages": 64,
+  "articles": 25,
+  "filename": "2026-12-29-The-David-Times.pdf",
   "pdf_url": "https://lacozy.github.io/davids-times/latest.pdf",
-  "archive_url": "https://lacozy.github.io/davids-times/issues/2026-12-28-The-David-Times.pdf",
-  "updated_at": "2026-12-28T13:31:21Z",
-  "size_bytes": 3995729
+  "archive_url": "https://lacozy.github.io/davids-times/issues/2026-12-29-The-David-Times.pdf",
+  "updated_at": "2026-12-29T13:31:22Z",
+  "size_bytes": 4195771
 }

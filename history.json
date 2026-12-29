@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "items": [
-    {
-      "date": "2026-12-18",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/18/economy/lutnick-ai-chips-export-controls",
-      "title": "The Senate\u2019s grueling Lutnick hearing missed a crucial truth about the AI market"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/17/mandarin-immersion-site-selected-over-frustrations-from-parents-about-school-closure",
-      "title": "SFUSD Students, Parents Protest School Closure for New Mandarin Immersion Site"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cw05334vvlv8o",
-      "title": "Justin Timberlake tells documentary he was abused as a toddler"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/17/australia/australia-antisemitism-report-bondi-intl-hnk",
-      "title": "Australian antisemitism inquiry finds no intelligence failures before Bondi massacre"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cqx2ee6evd8eo",
-      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "san_francisco",
-      "url": "sfist.com/2026/12/17/day-around-the-bay-52",
-      "title": "Day Around the Bay: SF ICE Director Confirms Officers Made Arrests Before Obtaining Warrants"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/17/south-bay-bart-extension-cost-jumps-to-more-than-15-billion",
-      "title": "South Bay BART Extension Cost Jumps to More Than $15 Billion"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/a-tale-of-two-tenderloins",
-      "title": "Tale of two Tenderloins: North and south conditions vary vastly"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/dave-the-diver-is-getting-official-mod-support-in-2027-though-the-chaser-to-that-shot-is-the-like-a-dragon-and-godzilla-dlcs-being-delisted-this-month",
-      "title": "Dave the Diver is getting official mod support in 2027, though the chaser to that shot is the Like a Dragon and Godzilla DLCs being delisted this month"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/paradox-reportedly-tell-staff-genai-use-is-a-company-direction-rather-than-a-personal-choice-in-what-sounds-like-the-most-boneheaded-presentation-ever-given",
-      "title": "Paradox reportedly tell staff genAI use is a \"company direction\" rather than a \"personal choice\" in what sounds like the most boneheaded presentation ever given"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "gaming",
-      "url": "eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-      "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/stranger-than-heaven-unusually-leaves-would-be-pc-players-in-purgatory-for-a-little-bit-longer-as-its-demo-wont-hit-our-game-boxes-until-launch",
-      "title": "Stranger Than Heaven unusually leaves would-be PC players in purgatory for a little bit longer, as its demo won't hit our game boxes until launch"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "movies",
-      "url": "variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610",
-      "title": "Robert Pattinson and Matt Reeves to Produce Remake of \u2018The Hidden\u2019 at New Line"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "movies",
-      "url": "variety.com/2026/film/box-office/global-box-office-slip-34-billion-2027-gower-street-1236978109",
-      "title": "Global Box Office to Slip to $34.9 Billion in 2027 as China Rebounds, Gower Street Predicts"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "movies",
-      "url": "deadline.com/2026/12/kevin-connolly-break-randall-emmett-1237254184",
-      "title": "Kevin Connolly Leads Horror Film \u2018Break\u2019"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "television",
-      "url": "deadline.com/2026/12/the-gilded-age-ratings-viewership-record-episode-407-1237253696",
-      "title": "\u2018The Gilded Age\u2019 Hits Another Series High Viewership Ahead Of Season 4 Finale On HBO"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "television",
-      "url": "tvline.com/2349837/what-to-watch-december-18-2026-tv-shows-movies-streaming",
-      "title": "What To Watch Friday: Tulsa King Finale And Spin-Off, New Yellowjackets, And More"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "television",
-      "url": "deadline.com/2026/12/netflix-fifa-world-cup-rights-2030-2034-1237253586",
-      "title": "Netflix And FIFA Confirm Streaming Exclusive In U.S. For 2030 And 2034 World Cup Tournaments"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "software_cs",
-      "url": "thenewstack.io/meta-muse-realtime-voice",
-      "title": "Meta makes the voice model that powers Muse available to developers"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "software_cs",
-      "url": "thenewstack.io/opencode-rust-desktop-rewrite",
-      "title": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "software_cs",
-      "url": "theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
-      "title": "'Techflation' will swallow much of next year's IT budget increases"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it",
-      "title": "Thinking Machines launches its real-time AI model in limited preview"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-      "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand next week"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "markets",
-      "url": "bbc.co.uk/news/articles/ckvg22dl1nq2o",
-      "title": "Flood of console sales for GTA 6 drives up UK shop sales"
-    },
-    {
-      "date": "2026-12-18",
-      "section": "markets",
-      "url": "bbc.co.uk/news/articles/c9n70004py6ko",
-      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says"
-    },
     {
       "date": "2026-12-19",
       "section": "top_news",
@@ -1602,6 +1452,156 @@
       "section": "markets",
       "url": "bbc.co.uk/news/articles/cj5y1z6kzzxro",
       "title": "'I'm not a size 10!' - Your rights to return Christmas presents"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/c6d99q3lgje4o",
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/olivia-kim-quinn-autopsy",
+      "title": "Autopsy: Bullet that killed Olivia Kim Quinn traveled \u2018left to right\u2019"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/29/europe/putin-finland-missile-response-intl",
+      "title": "Putin insists cruise missile that crossed into Finland malfunctioned; analysts are less sure"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/29/europe/pope-leo-dog-max-intl",
+      "title": "Meet Max, the new Chow Chow puppy gifted to Pope Leo\u2019s papal household"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/c68jj8vmkvpko",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/28/us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
+      "title": "US Strikes Cuba in a Major Escalation Leading to a Diplomatic Rupture"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/29/new-years-eve-2026-san-francisco-bay-area-bart-muni-vta-caltrain-samtrans-schedule-free-rides-nye-dec-31",
+      "title": "New Year\u2019s Eve Plans? What to Know About Late-Night Transit and Getting Home Safe"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/bayview-gumbo-social-recipe",
+      "title": "Bayview\u2019s \u2018Mr. Gumbo\u2019 shares his famous stew: Vegan style"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "gaming",
+      "url": "ign.com/articles/pokemon-winds-and-waves-gameplay-leak-controversy",
+      "title": "Fresh Pok\u00e9mon Winds and Waves Leak Sparks Debate About Combat System Despite Appearing to Come From a Years Old Build"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "gaming",
+      "url": "ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
+      "title": "'I Took One Picture' \u2014 GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "gaming",
+      "url": "pcgamer.com/hardware/gaming-mice/pc-gamer-hardware-awards-the-best-gaming-mouse-of-2026-is-the-razer-viper-v4-pro",
+      "title": "PC Gamer Hardware Awards: The best gaming mouse of 2026 is... the Razer Viper V4 Pro"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "gaming",
+      "url": "ign.com/articles/avengers-doomsday-scrolling-could-you-really-crash-one-universe-into-another",
+      "title": "Avengers: Doomsday Scrolling \u2014 Could You Really Crash One Universe Into Another?"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "movies",
+      "url": "variety.com/2026/film/global/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463",
+      "title": "Michael Sirow and Tennyson Crowe Join Russell Crowe and Priyanka Chopra Jonas in Sci-Fi Action Thriller \u2018Bluefly\u2019 (EXCLUSIVE)"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "movies",
+      "url": "variety.com/2026/film/news/macaulay-culkin-catherine-ohara-home-alone-reunion-1236985450",
+      "title": "Macaulay Culkin Says He and Catherine O\u2019Hara Had \u2018Lost Track\u2019 of Each Other Before His Walk of Fame Ceremony, But They Began \u2018Talking About Doing Some Stuff Together\u2019"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "movies",
+      "url": "deadline.com/2026/12/federal-film-incentive-adam-schiff-2027-princess-bride-1237259534",
+      "title": "Adam Schiff Resurrects \u2018The Princess Bride\u2019 Quote To Prove Dedication For Passing Federal Film Incentive"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914",
+      "title": "Amy Poehler\u2019s Peacock Comedy \u2018Dig\u2019 Renewed for Season 2"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "television",
+      "url": "deadline.com/2026/12/jennifer-saunders-sketch-comedy-bbc-not-returning-1237259526",
+      "title": "Jennifer Saunders Says BBC Doesn\u2019t Have \u201cWill Or Money\u201d For Sketch Comedy Today"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/lucas-wong-ning-chang-tsao-jui-yuan-a-time-1236985440",
+      "title": "Lucas Wong, Ning Chang and Tsao Jui-yuan on \u2018A Time,\u2019 a Boy Frozen at 18 and the Friends Who Grow Old Without Him"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "software_cs",
+      "url": "thenewstack.io/claude-generated-ci-checks",
+      "title": "Claude Code\u2019s creator asked AI to prevent 90% of past bugs. It got to 40% overnight."
+    },
+    {
+      "date": "2026-12-29",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "software_cs",
+      "url": "thenewstack.io/openssh-ai-vulnerability-scanner",
+      "title": "OpenSSH packed more than a year\u2019s worth of changes into 10 weeks \u2014 with help from AI"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "software_cs",
+      "url": "spectrum.ieee.org/neuromorphic-gadgets",
+      "title": "Brain-Like Computing Is Coming to Consumers in 2027"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html",
+      "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/cq999y8ezkxxo",
+      "title": "Discount retailer Poundstretcher on brink of administration"
+    },
+    {
+      "date": "2026-12-29",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts"
     }
   ]
 }
