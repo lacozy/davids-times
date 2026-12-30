@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "items": [
-    {
-      "date": "2026-12-19",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/ck1l00re22gyo",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/disarmed",
-      "title": "Disarmed"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/c6y80857zv9no",
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/19/europe/france-protests-holiday-intl",
-      "title": "Retailers fear shopping disruption as France braces for pre-Christmas protests"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/18/europe/lampedusa-migrants-children-dead-intl",
-      "title": "Girl wearing \u2018Hope\u2019 t-shirt among 19 killed after dinghy hits rocks near migrant hub Lampedusa"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/sf-they-dont-make-them-like-horace-thomas-anymore",
-      "title": "They don\u2019t make San Franciscans like Horace Thomas anymore"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/18/san-francisco-rent-new-laws-renters-landlords-2026-2027",
-      "title": "San Francisco\u2019s New Tenant Protections You Need to Know About in 2027"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/18/new-lawsuit-claims-8-4-billion-science-bond-voters-just-passed-is-unconstitutional",
-      "title": "New Lawsuit Claims $8.4 Billion Science Bond Voters Just Passed Is Unconstitutional"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "gaming",
-      "url": "eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-      "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "gaming",
-      "url": "pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday",
-      "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
-      "title": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "gaming",
-      "url": "pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam",
-      "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "movies",
-      "url": "variety.com/2026/film/reviews/the-watch-americas-nuclear-mission-review-1236979339",
-      "title": "\u2018The Watch: America\u2019s Nuclear Mission\u2019 Review: A Bracing Documentary Looks Behind the Curtain of America\u2019s Nuclear Deterrence"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "movies",
-      "url": "deadline.com/2026/12/chi-mcbride-cause-of-death-hawaii-five-o-1237254744",
-      "title": "\u2018Hawaii Five-O\u2019 Star Chi McBride\u2019s Cause Of Death Revealed"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "movies",
-      "url": "deadline.com/2026/12/samuel-l-jackson-nick-fury-absence-avengers-1237254739",
-      "title": "Samuel L. Jackson Questions Nick Fury\u2019s Absence From \u2018Avengers\u2019: \u201cHow The F*** Did I Miss That?\u201d"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "television",
-      "url": "deadline.com/2026/12/the-circle-season-8-winner-hulu-1237254770",
-      "title": "\u2018The Circle\u2019 Season 8 Crowns Winner On Hulu"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/lily-collins-emily-in-paris-jd-vance-1236979016",
-      "title": "Lily Collins Pulled Out of \u2018Emily in Paris\u2019 Event Over JD Vance\u2019s Attendance"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "television",
-      "url": "deadline.com/2026/12/matlock-trailer-season-3-1237254542",
-      "title": "\u2018Matlock\u2019 Trailer Reveals New Beginnings For Matty & Olympia In Season 3"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "software_cs",
-      "url": "thenewstack.io/chatgpt-intelligent-ui-compiler",
-      "title": "ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "software_cs",
-      "url": "arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data",
-      "title": "PBS station learned \u201cimportant lessons\u201d after losing access to 50TB of data"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
-      "title": "Cybersecurity leaders are not alright"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "software_cs",
-      "url": "thenewstack.io/choose-best-coding-llm",
-      "title": "How to choose the best coding LLM for your team"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/18/apple-is-showing-early-signs-of-a-longer-term-comeback-what-the-charts-say.html",
-      "title": "Apple is showing early signs of a longer-term comeback. What the charts say"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/18/constellation-energy-is-more-than-an-ai-power-play-why-im-buying-the-stock.html",
-      "title": "Constellation Energy is more than an AI power play. Why I'm buying the stock"
-    },
-    {
-      "date": "2026-12-19",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?"
-    },
     {
       "date": "2026-12-20",
       "section": "top_news",
@@ -1602,6 +1452,150 @@
       "section": "markets",
       "url": "cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
       "title": "From AI bets to oil shocks: Turbulent 2026 in six charts"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/30/europe/russia-strikes-ukraine-power-new-year-ceasefire-intl-hnk",
+      "title": "Tens of thousands left without power as Russia strikes Ukraine ahead of New Year ceasefire"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/29/bay-area-braces-for-heavy-rains-strong-winds-flash-floods",
+      "title": "Bay Area Braces for Heavy Rains, Strong Winds, Flash Floods"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
+      "title": "Meta AI chief apologizes after using a slur to describe \u2018stupid\u2019 humans"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cme33450xl04o",
+      "title": "Adoption rights advocate Philomena Lee who inspired Oscar-nominated film dies"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cmeqqj05qlj4o",
+      "title": "Six dead during US East Coast storm as West Coast braces for own disruption"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/mission-local-staffers-pick-the-stories-in-2026-that-stayed-with-them",
+      "title": "Mission Local staffers pick the stories in 2026 that stayed with them"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/30/new-2027-bridge-tolls-bay-area-bay-bridge-golden-gate-carquinez-how-to-replace-fastrak",
+      "title": "Bridge Tolls Are About to Go Up \u2014 and Your FasTrak Might Not Work Anymore"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/russians-ring-in-the-new-year-with-classic-olivier-potato-salad",
+      "title": "Russians ring in the New Year with classic Olivier potato salad"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "gaming",
+      "url": "ign.com/articles/complete-crimson-deserts-charting-the-unknown-dlc-with-our-updated-map-and-guide",
+      "title": "Discover Everything New in Crimson Desert With Our Updated Interactive Map and Guide"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "gaming",
+      "url": "ign.com/articles/zelda-ocarina-of-time-remake-map-and-guide-update-have-you-really-reached-100",
+      "title": "Zelda Ocarina of Time Remake Map and Guide Update: Have You Really Reached 100%?"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "gaming",
+      "url": "ign.com/articles/relationship-level-patch-gta-6",
+      "title": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "movies",
+      "url": "deadline.com/2026/12/french-box-office-rebounds-2026-admissions-190m-1237260065",
+      "title": "French Box Office Rebounds In 2026 As Admissions Hit 190M; \u2018Spider-Man: Brand New Day\u2019 & \u2018The \u2018Odyssey\u2019 Top Chart"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "movies",
+      "url": "variety.com/2026/film/news/women-directors-2026-study-celluloid-ceiling-1236985855",
+      "title": "Women Accounted for 12% of Directors Working on 2026\u2019s 250 Top-Grossing Movies, Down 6% From 2022"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "movies",
+      "url": "hollywoodreporter.com/movies/movie-news/clint-eastwood-last-photo-daughter-francesca-eastwood-1236786713",
+      "title": "Francesca Eastwood Reveals Last Photo She Took of Dad Clint Eastwood: \u201cHe Doesn\u2019t Just Belong to Me, He Belongs to the Whole World\u201d"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597",
+      "title": "\u2018Emily in Paris\u2019 Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "television",
+      "url": "deadline.com/2026/12/marlin-southerland-cause-of-death-yellowstone-actor-1237259871",
+      "title": "Marlin \u201cBoots\u201d Southerland\u2019s Cause Of Death Revealed; \u2018Yellowstone\u2019 Actor Was 80"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "television",
+      "url": "deadline.com/feature/2026-tv-premiere-dates-1236391902",
+      "title": "2026-27 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "software_cs",
+      "url": "thenewstack.io/vercel-sdk-event-loop",
+      "title": "A single chat request stalled a Node.js health check for 8 seconds \u2014 before the AI model was even called"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "software_cs",
+      "url": "spectrum.ieee.org/teen-mentors-stem-research",
+      "title": "Teen Mentors Open the Door to STEM Research"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "software_cs",
+      "url": "thenewstack.io/opencode-code-mode-api",
+      "title": "OpenCode 2.7 changes what AI agents can do even when shell access is blocked"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "software_cs",
+      "url": "spectrum.ieee.org/moon-radio-spectrum",
+      "title": "Who Gets the Moon\u2019s Radio Spectrum?"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
+      "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html",
+      "title": "I'm buying Ferrari stock for a competitive edge few companies can match"
+    },
+    {
+      "date": "2026-12-30",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/cqdr11k4ge82o",
+      "title": "India's biggest corporate feuds that went public in 2026"
     }
   ]
 }
