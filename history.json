@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "items": [
-    {
-      "date": "2026-12-20",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cqp9d9l7lxr5o",
-      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/sfpd-says-off-duty-cbp-officer-called-911-only-after-shooting-olivia-kim-quinn",
-      "title": "SFPD says off-duty CBP officer called 911 only after shooting Olivia Kim Quinn"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl",
-      "title": "Iran bans GTA VI over drug use, sexual content and \u201cunconventional relationships\u201d"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/c8r4g4v691xgo",
-      "title": "Serbia seeks international help to investigate factory explosion"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/20/politics/senate-vote-ndaa-fisa-college-sports-hnk",
-      "title": "Senate passes college sports overhaul and key surveillance bill at the 11th hour"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/19/lawyer-for-detained-usf-nursing-professor-says-ice-skipped-required-review",
-      "title": "Lawyer for Detained USF Nursing Professor Says ICE Skipped Required Review"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "san_francisco",
-      "url": "sfist.com/2026/12/19/former-ai-safety-researcher-hospitalized-ending-26-day-hunger-strike-at-anthropic-hq",
-      "title": "Former AI Safety Researcher Hospitalized, Ending 26-Day Hunger Strike at Anthropic HQ"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "san_francisco",
-      "url": "sfstandard.com/2026/12/19/senate-passes-valkyries-resolution-ted-cruz-adam-schiff",
-      "title": "Senate passes Valkyries resolution, unchanged, a day after Ted Cruz blocked it"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
-      "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "gaming",
-      "url": "pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out",
-      "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/moonblade-the-goddess-of-the-abyss-is-a-3ds-looking-metroidvania-set-in-a-hollowed-out-earth-hidden-behind-a-door-thats-been-closed-for-20000-years",
-      "title": "Moonblade: The Goddess of the Abyss is a 3DS-looking metroidvania set in a hollowed out earth hidden behind a door that's been closed for 20,000 years"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "gaming",
-      "url": "pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is",
-      "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "movies",
-      "url": "variety.com/2026/film/news/zendaya-dune-denis-villeneuve-euphoria-auditioning-disney-1236980202",
-      "title": "Zendaya Sent Denis Villeneuve an Episode of \u2018Euphoria\u2019 Before Auditioning for \u2018Dune\u2019: \u2018I Know I Did Disney Before, But I Can Do Other Things!\u2019"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "movies",
-      "url": "variety.com/2026/film/news/timothee-chalamet-pete-davidson-rap-xan-mob-snl-1236980451",
-      "title": "Timoth\u00e9e Chalamet and Pete Davidson Reunite Their Rap Duo Xan Mob on \u2018SNL\u2019 for Variety\u2019s Actors on Actors Parody"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "movies",
-      "url": "hollywoodreporter.com/movies/movie-news/kat-dennings-nick-norahs-infinite-playlist-studio-upper-arms-1236780815",
-      "title": "Kat Dennings Says \u2018Nick and Norah\u2019s Infinite Playlist\u2019 Studio Wanted Her Upper Arms Covered in Costume \u201cTo Make Sure I Didn\u2019t Look Too Fat\u201d"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "television",
-      "url": "deadline.com/2026/12/boston-blue-amaury-nolasco-recast-1237255052",
-      "title": "\u2018Boston Blue\u2019 Creator Explains Casting Change As Amaury Nolasco Takes Role"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "television",
-      "url": "deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172",
-      "title": "Michael Che Tricks Colin Jost Into Taking Shot On \u2018SNL\u2019s Final Weekend Update Of 2026: \u201cDon\u2019t Tell The FCC\u201d"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "television",
-      "url": "tvline.com/2347384/smallville-inspired-by-unmade-pilot-batman-series-bruce-wayne",
-      "title": "Smallville Was Inspired By An Unmade Pilot For A Batman Series"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers \u2018confused and frustrated\u2019"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "software_cs",
-      "url": "thenewstack.io/anthropic-rattle-verified-language",
-      "title": "Anthropic built a programming language to verify AI-generated code \u2014 but there\u2019s a catch"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "software_cs",
-      "url": "thenewstack.io/ai-code-review-rubric-2",
-      "title": "One engineer just rebuilt code review around his AI outages. Here\u2019s why it matters for reviewers."
-    },
-    {
-      "date": "2026-12-20",
-      "section": "software_cs",
-      "url": "spectrum.ieee.org/california-deepfake-law",
-      "title": "California Compels Big Tech to Label Media to Reveal Deepfakes"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
-      "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-      "title": "New Berkshire buys push its Delta stake above 10%"
-    },
-    {
-      "date": "2026-12-20",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid"
-    },
     {
       "date": "2026-12-21",
       "section": "top_news",
@@ -1596,6 +1446,144 @@
       "section": "markets",
       "url": "bbc.co.uk/news/articles/cqdr11k4ge82o",
       "title": "India's biggest corporate feuds that went public in 2026"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cwlyy8dexke3o",
+      "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "san_francisco",
+      "url": "sfstandard.com/2026/12/30/draymond-green-warriors-trade-legacy",
+      "title": "Kawakami: The defiance, will, and chaotic magic of the Draymond Green Era"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/c6zjjnpp0nmko",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/31/business/trump-china-car-ban-hnk",
+      "title": "Trump signs law banning Chinese cars from US for 15 years"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/31/health/blue-zones-longevity-neighborhoods",
+      "title": "What I learned from the world\u2019s healthiest people. (It\u2019s not what you think)"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/31/free-things-to-do-rain-bay-area-january-2027-new-year",
+      "title": "We Made Itineraries for Your First Weekend of 2027 (Including Many Free Ideas)"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2026/12/los-globos-de-color",
+      "title": "Los globos de color"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "san_francisco",
+      "url": "sfstandard.com/2026/12/30/new-years-eve-best-sf-bars",
+      "title": "No cover, no problem: 27 San Francisco bars to ring in the new year"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "gaming",
+      "url": "pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up",
+      "title": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "gaming",
+      "url": "pcgamer.com/games/pc-gamer-chief-cozy-officer-lauren-mortons-top-10-games-of-2026",
+      "title": "PC Gamer chief cozy officer Lauren Morton's top 10 games of 2026"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "movies",
+      "url": "hollywoodreporter.com/movies/movie-news/sidney-kimmel-dead-producer-financier-crazy-rich-asians-1236787497",
+      "title": "Sidney Kimmel, Fashion Mogul Turned Film Financier and Producer, Dies at 98"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "movies",
+      "url": "hollywoodreporter.com/movies/movie-news/margaret-cho-claims-famous-producer-offered-1-million-sex-1236787715",
+      "title": "Margaret Cho Claims \u201cVery Famous\u201d Producer Offered Her $1 Million to Have Sex"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "movies",
+      "url": "deadline.com/2026/12/shakespeare-globe-tina-gharavi-feature-writer-lost-years-1237260587",
+      "title": "Shakespeare\u2019s Globe Partners With BAFTA-Nominated Filmmaker Tina Gharavi To Develop Feature About Writer\u2019s \u201cLost\u201d Years"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/new-york-gay-bar-harry-potter-death-threats-1236986157",
+      "title": "NYC Gay Bar Receives Death Threats After Airing \u2018Harry Potter\u2019 Series: \u2018The Outrage Was Not Something We Were Equipped to Fully Handle\u2019"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "television",
+      "url": "hollywoodreporter.com/tv/tv-news/mayfair-witches-salem-coven-premiere-anne-rice-taltos-incest-1236786515",
+      "title": "Vampires, the Talamasca and Incest: \u2018Mayfair Witches\u2019 EPs on Diverging From \u2018Taltos\u2019 and What\u2019s Ahead in Season 3"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "television",
+      "url": "deadline.com/2026/12/the-wire-karen-alleged-employer-weill-cornell-statement-1237260348",
+      "title": "\u2018The Wire\u2019 Photo Shoot Marking Anniversary Goes Viral; Woman Involved In Incident Prompts Alleged Employer To Release Statement"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "software_cs",
+      "url": "thenewstack.io/github-stars-ai-agents",
+      "title": "244,000 stars, just 28 commits: GitHub\u2019s 10 hottest projects of 2026 are all about AI agents"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "software_cs",
+      "url": "thenewstack.io/bytedance-ui-tars-npm-vulnerability",
+      "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm."
+    },
+    {
+      "date": "2026-12-31",
+      "section": "software_cs",
+      "url": "spectrum.ieee.org/engineering-milestones-in-2027",
+      "title": "11 Engineering Milestones to Expect in 2027"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy",
+      "title": "Is Kalshi stacked against the little guy?"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/30/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
+      "title": "Thursday's big stock stories: What\u2019s likely to move the market in the next trading session"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/cr1eegddg6ewo",
+      "title": "Household energy bills forecast to fall in spring - but by just 1%"
+    },
+    {
+      "date": "2026-12-31",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+      "title": "This tiny Asian country is set to be the first to fly tourists in air taxis"
     }
   ]
 }
