@@ -1,156 +1,6 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "items": [
-    {
-      "date": "2026-12-21",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/c3y00rpvzy8yo",
-      "title": "Four Seasons frontman Frankie Valli dies aged 92"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "san_francisco",
-      "url": "sfist.com/2026/12/20/person-fatally-struck-by-n-judah-train-in-inner-sunset-late-saturday-night",
-      "title": "Person Fatally Struck by N Judah Train in Inner Sunset Late Saturday Night"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "top_news",
-      "url": "bbc.com/news/articles/cqp88nw0nxyyo",
-      "title": "China threatens 'measures' against US laws to restrict AI chip exports"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/21/business/openai-agents-experimental-model-hnk",
-      "title": "OpenAI shuts down experimental model after agents wrote poetry, created a \u2018daughter\u2019 and held virtual wedding"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "top_news",
-      "url": "cnn.com/2026/12/20/middleeast/lebanon-killed-hezbollah-beirut-intl",
-      "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "san_francisco",
-      "url": "sfist.com/2026/12/20/sf-giants-held-annual-team-party-at-drag-show-night-before-mlb-banned-pride-uniforms",
-      "title": "SF Giants Held Annual Team Party at Drag Show Night Before MLB Banned Pride Uniforms"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "san_francisco",
-      "url": "missionlocal.org/2026/12/tax-the-rich",
-      "title": "Oligarchs 2.0: The crusade to tax the rich reaches a moment of truth"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "san_francisco",
-      "url": "ww2.kqed.org/news/2026/12/21/california-prison-higher-education-push-expands-to-san-quentin",
-      "title": "California Prison Higher Education Push Expands to San Quentin"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew",
-      "title": "Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "gaming",
-      "url": "rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026",
-      "title": "Hooded Horse release new trailer for long-awaited space RTS Falling Frontier, with the devs now working on a demo after a \"huge and productive\" 2026"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "gaming",
-      "url": "ign.com/articles/kotor-remake-writing-changes-kotor-2-books",
-      "title": "Star Wars: Knights of the Old Republic Remake Will Make Changes Based On the Expanded Lore, Including KOTOR 2"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "gaming",
-      "url": "ign.com/articles/dragon-warrior-monsters-2-taras-adventure",
-      "title": "Dragon Warrior Monsters 2: Tara's Adventure"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "movies",
-      "url": "variety.com/2026/film/global/godfather-movies-corleone-global-tourism-map-mayor-1236981177",
-      "title": "\u2018The Godfather\u2019 Movies Put Corleone on Global Tourism Map, but Town\u2019s Mayor Is Not Pleased"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "movies",
-      "url": "variety.com/2026/film/news/squid-game-lee-jung-jae-ex-alibaba-chief-fan-luyuan-china-jv-1236981173",
-      "title": "\u2018Squid Game\u2019 Star Lee Jung-jae\u2019s Artist Company Teams With Former Alibaba Entertainment Chief Fan Luyuan on Korea-China Joint Venture"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "movies",
-      "url": "deadline.com/2026/12/jennifer-aniston-wraps-olivia-wilde-naughty-1237255325",
-      "title": "Jennifer Aniston Wraps Olivia Wilde\u2019s \u2018Naughty\u2019, Teases \u201cWild & Wacky Christmas Ride\u201d"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/young-sheldon-losing-insurance-hollywoods-production-exodus-1236980801",
-      "title": "\u2018Young Sheldon\u2019 Workers Are \u2018Driving Ubers\u2019 and \u2018Losing Their Insurance\u2019 Because of Hollywood\u2019s Production Exodus, Says Annie Potts: \u2018It\u2019s Just Got to Change\u2019"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "television",
-      "url": "variety.com/2026/tv/news/real-housewives-beverly-hills-bozoma-saint-john-hospitalized-1236980784",
-      "title": "\u2018Real Housewives of Beverly Hills\u2019 Star Bozoma Saint John Hospitalized After Falling 3 Stories During Honeymoon: \u2018It\u2019s a Miracle I Survived\u2019"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "television",
-      "url": "deadline.com/2026/12/bbc-breakfast-tina-daheley-naga-munchetty-replacement-1237255558",
-      "title": "\u2018BBC Breakfast\u2019 Announces Tina Daheley As Naga Munchetty\u2019s Successor"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "software_cs",
-      "url": "thenewstack.io/ory-ai-agent-permissions",
-      "title": "Developers hand agents a human\u2019s credentials. Then the logs say the human did it."
-    },
-    {
-      "date": "2026-12-21",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "software_cs",
-      "url": "thenewstack.io/1password-agents-standing-access",
-      "title": "Your AI agent finished the job. Why does it still have access?"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "software_cs",
-      "url": "techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film",
-      "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/21/scotts-miracle-gro-underperformed-in-2026-jpmorgan-says-its-a-buy.html",
-      "title": "JPMorgan upgrades this lawn stock on cheap valuation and hefty dividend yield"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "markets",
-      "url": "cnbc.com/2026/12/21/dollar-store-upgraded-as-consumers-trade-down-with-budgets-tightening.html",
-      "title": "Dollar store upgraded as wealthy consumers trade down with budgets tightening"
-    },
-    {
-      "date": "2026-12-21",
-      "section": "markets",
-      "url": "bbc.co.uk/news/articles/c35y19vlx8vpo",
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents"
-    },
     {
       "date": "2026-12-22",
       "section": "top_news",
@@ -1584,6 +1434,150 @@
       "section": "markets",
       "url": "cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
       "title": "This tiny Asian country is set to be the first to fly tourists in air taxis"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cxr556j571y1o",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "san_francisco",
+      "url": "sfstandard.com/2026/12/31/ice-releases-usf-nursing-professor-ann-lawani",
+      "title": "ICE releases USF nursing professor after 3 months in custody"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "top_news",
+      "url": "bbc.com/news/articles/cmzxx0gyj8k0o",
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "top_news",
+      "url": "cnn.com/2026/12/31/us/ca-supreme-court-death-penalty",
+      "title": "California Supreme Court rejects Gov. Newsom\u2019s request to commute hundreds of death sentences"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "top_news",
+      "url": "cnn.com/2027/01/01/us/bryan-kohberger-sister-fbi-interview",
+      "title": "Confessed Idaho killer Bryan Kohberger\u2019s sister tells FBI he was \u2018acting weird\u2019 before arrest"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "san_francisco",
+      "url": "missionlocal.org/2027/01/rent-san-francisco-playhouse",
+      "title": "\u2018How we gonna pay\u2019: \u2018Rent\u2019 comes to San Francisco at an apt moment"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/31/the-bay-areas-been-battered-by-storms-heres-whats-ahead",
+      "title": "The Bay Area\u2019s Been Battered By Storms: Here\u2019s What\u2019s Ahead"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "san_francisco",
+      "url": "ww2.kqed.org/news/2026/12/31/have-tech-billionaires-waged-a-war-on-democracy",
+      "title": "Have Tech Billionaires Waged a \u2018War on Democracy\u2019?"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "gaming",
+      "url": "pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next",
+      "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "gaming",
+      "url": "pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown",
+      "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "gaming",
+      "url": "ign.com/articles/sony-sues-us-government-to-get-full-tariff-refund-back",
+      "title": "Sony Sues US Government to Get Full Tariff Refund Back"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "movies",
+      "url": "deadline.com/2026/12/caroline-thompson-dead-1237260827",
+      "title": "Caroline Thompson Dies: \u2018Edward Scissorhands\u2019 & \u2018The Nightmare Before Christmas\u2019 Writer Was 70"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "movies",
+      "url": "variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827",
+      "title": "Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film \u2018The Tropic Sun and His Eyes\u2019 as Executive Producers (EXCLUSIVE)"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "movies",
+      "url": "hollywoodreporter.com/movies/movie-news/elon-musk-grok-ai-odyssey-movie-missed-deadline-1236786742",
+      "title": "Elon Musk Misses His Own Deadline to Release a Full-Length AI \u2018Odyssey\u2019 Movie"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "television",
+      "url": "variety.com/2026/tv/news/dave-chappelle-homophobic-joke-andy-cohen-engagement-1236987354",
+      "title": "Dave Chappelle Makes Homophobic Joke About Andy Cohen\u2019s Engagement During \u2018New Year\u2019s Eve Live\u2019: \u2018I Thought You Was a Wife!\u2019"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "television",
+      "url": "hollywoodreporter.com/tv/tv-news/watch-dick-clarks-new-years-rockin-eve-2027-streaming-free-1236786959",
+      "title": "Where to Watch \u2018Dick Clark\u2019s New Year\u2019s Rockin\u2019 Eve\u2019 2027 With Ryan Seacrest Online"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "television",
+      "url": "hollywoodreporter.com/tv/tv-news/netflix-january-2027-new-releases-movies-tv-1236788525",
+      "title": "Netflix\u2019s New Releases Coming in January 2027"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "software_cs",
+      "url": "spectrum.ieee.org/computer-science-board-game",
+      "title": "Engineer Turns Basic Computer Science Into a Family Board Game"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "software_cs",
+      "url": "techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
+      "title": "The government squeezes in one more startup stake before 2027"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "software_cs",
+      "url": "theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
+      "title": "Ladybird browser flies onto Windows"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "software_cs",
+      "url": "thenewstack.io/brendan-gregg-performance-prompts",
+      "title": "OpenAI engineer says AI helps fix dozens of bugs a week \u2014 \u201cI\u2019m working harder than ever\u201d"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "markets",
+      "url": "bbc.co.uk/news/articles/cmlyy8yv9z7yo",
+      "title": "Energy bills rise for millions as price cap jumps by 26%"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/31/josh-brown-verisign-stock-breakout.html",
+      "title": "Josh Brown says this 'toll booth' stock is breaking out right as 2026 wraps up"
+    },
+    {
+      "date": "2027-01-01",
+      "section": "markets",
+      "url": "cnbc.com/2026/12/31/a-way-to-generate-extra-income-as-magnificent-seven-stocks-lose-momentum.html",
+      "title": "A way to generate extra income as Magnificent Seven stocks lose momentum"
     }
   ]
 }
